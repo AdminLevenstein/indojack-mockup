@@ -537,20 +537,6 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
   #ij .jack-stage{right:2vw!important;bottom:calc(var(--tear) - 6px)!important}
   #ij .jack{width:min(68vw,330px)!important}
 }
-
-/* 2026-12-02: Barista taste test section (founder interview video) */
-#ij .taste-test{background:var(--cream);padding:clamp(8px,1.5vw,24px) var(--g) calc(var(--section-space) + var(--tear));padding-left:var(--left-g)}
-#ij .tt-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(40px,5vw,80px);align-items:center;max-width:1240px;margin:0 auto}
-#ij .tt-vid{padding:14px 14px 46px;transform:rotate(1.2deg);order:2}
-#ij .tt-vid video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#24170C}
-#ij #specs{padding-bottom:clamp(48px,6vw,96px)}
-#ij .tt-frame{position:relative}
-#ij .tt-play{position:absolute;left:50%;top:50%;margin:calc(clamp(44px,5vw,64px)/-2) 0 0 calc(clamp(44px,5vw,64px)/-2);width:clamp(44px,5vw,64px);height:clamp(44px,5vw,64px);border:3px solid #1a1206;border-radius:50%;background:#5C391E;color:#FAF6EF;font-size:clamp(18px,2.4vw,28px);line-height:1;padding-left:.18em;cursor:pointer;box-shadow:4px 4px 0 #1a1206;transition:transform .15s}
-#ij .tt-play:hover{transform:scale(1.08)}
-#ij .tt-frame.playing .tt-play{display:none}
-#ij .tt-copy h2{font-size:clamp(2.4rem,4.4vw,3.8rem);line-height:1.08;margin:0 0 24px}
-#ij .tt-copy p{font-size:19px;line-height:1.7;margin:0 0 16px;max-width:560px}
-@media (max-width:900px){#ij .tt-wrap{grid-template-columns:1fr}#ij .tt-vid{max-width:600px;width:100%;margin:0 auto}#ij .tt-play{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:15px;border-width:2px;box-shadow:2px 2px 0 #1a1206}}
 </style>
 </head>
 <body>
@@ -722,16 +708,6 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
 </section>
 
 <!-- 7 · SUBSCRIBE -->
-<section class="taste-test" id="tastetest">
-  <div class="tt-wrap">
-    <div class="tt-vid polaroid"><div class="tt-frame"><video playsinline preload="metadata" poster="img/barista-taste-test-thumb.jpg"><source src="founder-interview.mp4" type="video/mp4"></video><button class="tt-play" type="button" aria-label="Play the barista taste test video">&#9654;</button></div></div>
-    <div class="tt-copy">
-      <h2>Our founder</h2>
-      <p>Nicholas Levenstein brought IndoJack to Tropical Nomad in Canggu, Bali, and handed a pod to Banes, one of the best baristas pulling shots on the island today. Hear what a pro thinks of IndoJack!</p>
-    </div>
-  </div>
-</section>
-
 <section class="sub torn-tb" id="subscribe">
   <div class="wrap grid">
     <div class="reveal">
@@ -740,7 +716,7 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
       <div class="step"><span class="n">01</span><div><h3>Customize</h3><p>Choose your box, or pre-order The Annual Expedition, delivered in 4 shipments of 6 boxes, one every 3 months.</p></div></div>
       <div class="step"><span class="n">02</span><div><h3>Enjoy</h3><p>Experience the freshest roasted coffee right to you, and receive launch-day access and tasting-note updates.</p></div></div>
     </div>
-    <div class="photo polaroid"><img src="img/sub-box-logo.jpg" alt="Hands holding a white IndoJack Coffee box"><span class="illus">Illustration only, need photoshoot</span></div>
+    <div class="photo polaroid"><img src="img/sub-box-real.jpg" alt="A box of IndoJack Coffee capsules with six capsules" style="object-position:50% 50%"></div>
   </div>
 </section>
 
@@ -750,7 +726,7 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
     <div class="head"><p class="kicker">Recommended for you</p><h2>Choose your adventure</h2></div>
     <div class="annual reveal">
       <span class="flag">Best deal</span>
-      <div class="pic"><img src="img/sub-box-logo.jpg" alt="Hands holding a white IndoJack Coffee box" style="object-position:58% 45%"><span class="illus">Illustration only, need photoshoot</span></div>
+      <div class="pic" style="background:#fff;min-height:min(92vw,440px)"><img src="img/plan-annual-real.jpg" alt="IndoJack Coffee boxes and capsules" style="object-fit:contain"></div>
       <div class="info">
         <h3 class="plan-name">The annual expedition</h3>
         <p class="plan-sub">Yearly subscription</p>
@@ -764,14 +740,30 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
         <a class="btn btn-gold" href="https://buy.stripe.com/fZu28qeNW7yC5negSqf7i0f" target="_top">PRE-ORDER</a>
       </div>
     </div>
+    <div class="annual reveal" id="machine-bundle">
+      <span class="flag">With machine</span>
+      <div class="pic" style="background:#fff;min-height:min(92vw,440px)"><img src="img/plan-bundle-machine.jpg" alt="Black capsule coffee machine with IndoJack Coffee boxes and capsules" style="object-fit:contain"><span class="illus">Illustration only, final machine may differ</span></div>
+      <div class="info">
+        <h3 class="plan-name">The base camp kit</h3>
+        <p class="plan-sub">Yearly subscription + capsule machine</p>
+        <p class="price">$399</p>
+        <p class="meta">Everything you need to brew · first delivery estimated February 2027</p>
+        <ul class="ticks">
+          <li><b>1 capsule machine</b> · black · ready for our pods</li>
+          <li><b>24 boxes</b> · 10 pods each · <b>240 pods</b> for the year</li>
+          <li><b>4 shipments</b> of 6 boxes · one every 3 months · machine comes with the first</li>
+        </ul>
+        <a class="btn btn-gold" href="https://www.indojackcoffee.com/shop/p/the-base-camp-kit-1-year-of-indojack-capsules-capsule-machine-pre-order" target="_top">PRE-ORDER</a>
+      </div>
+    </div>
     <div class="trio">
-      <div class="tier dark reveal"><div class="sq"><img src="img/pack-2.jpg" alt=""><span class="illus">Illustration only, need photoshoot</span></div>
+      <div class="tier dark reveal"><div class="sq"><img src="img/plan-scout-real.jpg" alt="2 boxes of IndoJack Coffee capsules"></div>
         <div class="in"><h3 class="plan-name">The scout haul</h3><p class="plan-sub">Recon run</p><p class="price">$24</p>
         <ul class="ticks"><li><b>20</b> Single-Origin Pods</li><li>2 Boxes · Sumatran Arabica</li></ul><a class="btn btn-yellow" href="https://buy.stripe.com/7sYeVc5dmg582b259If7i00" target="_top">PRE-ORDER</a></div></div>
-      <div class="tier pop dark reveal"><div class="sq"><img src="img/plan-fortress.jpg" alt=""><span class="illus">Illustration only, need photoshoot</span></div>
+      <div class="tier pop dark reveal"><div class="sq"><img src="img/plan-fortress-real.jpg" alt="4 boxes of IndoJack Coffee capsules"></div>
         <div class="in"><h3 class="plan-name">The fortress raid</h3><p class="plan-sub">Daily drinker</p><p class="price">$48</p>
         <ul class="ticks"><li><b>40</b> Single-Origin Pods</li><li>4 Boxes · Daily Espresso Supply</li></ul><a class="btn btn-yellow" href="https://buy.stripe.com/4gM4gy21abOSeXOcCaf7i01" target="_top">PRE-ORDER</a></div></div>
-      <div class="tier dark reveal"><div class="sq"><img src="img/plan-legend.jpg" alt=""><span class="illus">Illustration only, need photoshoot</span></div>
+      <div class="tier dark reveal"><div class="sq"><img src="img/plan-legend-real.jpg" alt="6 boxes of IndoJack Coffee capsules"></div>
         <div class="in"><h3 class="plan-name">The legend stash</h3><p class="plan-sub">Private reserve</p><p class="price">$72</p>
         <ul class="ticks"><li><b>60</b> Single-Origin Pods</li><li>6 Boxes · Biggest Stash</li></ul><a class="btn btn-yellow" href="https://buy.stripe.com/4gMfZgbBK06a16Y7hQf7i02" target="_top">PRE-ORDER</a></div></div>
     </div>
@@ -939,10 +931,5 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
 var hero=document.querySelector('#ij section');function t(){var r=hero&&hero.getBoundingClientRect();b.classList.toggle('show',r?r.bottom<innerHeight*0.2:(window.pageYOffset>300))}
 window.addEventListener('scroll',t,{passive:true});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});t();})();</script>
 <script>(function(){var v=Date.now(),cur=(location.pathname.split('/').pop()||'index.html');document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');var m=/^(index|beans|adventure)\.html(\?[^#]*)?(#.*)?$/.exec(h);if(m&&m[1]+'.html'!==cur)a.setAttribute('href',m[1]+'.html?v='+v+(m[3]||''))})})();</script>
-<script>
-(function(){var f=document.querySelector('#tastetest .tt-frame');if(!f)return;var v=f.querySelector('video'),b=f.querySelector('.tt-play');
-function go(){f.classList.add('playing');v.controls=true;v.play();}
-b.addEventListener('click',go);v.addEventListener('click',function(){if(!v.controls)go();});})();
-</script>
 </body>
 </html>
