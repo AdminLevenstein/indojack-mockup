@@ -544,10 +544,14 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
 #ij .tt-vid{padding:14px 14px 46px;transform:rotate(1.2deg);order:2}
 #ij .tt-vid video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#24170C}
 #ij #specs{padding-bottom:clamp(48px,6vw,96px)}
-#ij .tt-frame{position:relative}
+#ij .tt-frame{position:relative;cursor:pointer}
+#ij .tt-thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.ij-vmodal{position:fixed;inset:0;z-index:2147483000;background:rgba(20,12,4,.92);display:none;align-items:center;justify-content:center;padding:16px}
+.ij-vmodal.open{display:flex}
+.ij-vmodal video{display:block;height:min(92vh,calc(92vw * 16 / 9));width:auto;max-width:92vw;aspect-ratio:9/16;background:#000;border:3px solid #1a1206;box-shadow:6px 6px 0 #1a1206;border-radius:6px}
+.ij-vmodal .ij-vclose{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:3px solid #1a1206;background:#F6E27A;color:#1a1206;font:700 24px/1 sans-serif;cursor:pointer;box-shadow:3px 3px 0 #1a1206}
 #ij .tt-play{position:absolute;left:50%;top:50%;margin:calc(clamp(44px,5vw,64px)/-2) 0 0 calc(clamp(44px,5vw,64px)/-2);width:clamp(44px,5vw,64px);height:clamp(44px,5vw,64px);border:3px solid #1a1206;border-radius:50%;background:#5C391E;color:#FAF6EF;font-size:clamp(18px,2.4vw,28px);line-height:1;padding-left:.18em;cursor:pointer;box-shadow:4px 4px 0 #1a1206;transition:transform .15s}
 #ij .tt-play:hover{transform:scale(1.08)}
-#ij .tt-frame.playing .tt-play{display:none}
 #ij .tt-copy h2{font-size:clamp(2.4rem,4.4vw,3.8rem);line-height:1.08;margin:0 0 24px}
 #ij .tt-copy p{font-size:19px;line-height:1.7;margin:0 0 16px;max-width:560px}
 @media (max-width:900px){#ij .tt-wrap{grid-template-columns:1fr}#ij .tt-vid{max-width:600px;width:100%;margin:0 auto}#ij .tt-play{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:15px;border-width:2px;box-shadow:2px 2px 0 #1a1206}}
@@ -724,14 +728,13 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
 <!-- 7 · SUBSCRIBE -->
 <section class="taste-test" id="tastetest">
   <div class="tt-wrap">
-    <div class="tt-vid polaroid"><div class="tt-frame"><video playsinline preload="metadata" poster="img/barista-taste-test-thumb.jpg"><source src="founder-interview.mp4" type="video/mp4"></video><button class="tt-play" type="button" aria-label="Play the barista taste test video">&#9654;</button></div></div>
+    <div class="tt-vid polaroid"><div class="tt-frame"><img class="tt-thumb" src="img/barista-taste-test-thumb.jpg" alt="IndoJack barista taste test video"><button class="tt-play" type="button" aria-label="Play the barista taste test video">&#9654;</button></div></div>
     <div class="tt-copy">
       <h2>Our founder</h2>
       <p>Nicholas Levenstein brought IndoJack to Tropical Nomad in Canggu, Bali, and handed a pod to Banes, one of the best baristas pulling shots on the island today. Hear what a pro thinks of IndoJack!</p>
     </div>
   </div>
 </section>
-
 <section class="sub torn-tb" id="subscribe">
   <div class="wrap grid">
     <div class="reveal">
@@ -956,9 +959,15 @@ var hero=document.querySelector('#ij section');function t(){var r=hero&&hero.get
 window.addEventListener('scroll',t,{passive:true});b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});t();})();</script>
 <script>(function(){var v=Date.now(),cur=(location.pathname.split('/').pop()||'index.html');document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');var m=/^(index|beans|adventure)\.html(\?[^#]*)?(#.*)?$/.exec(h);if(m&&m[1]+'.html'!==cur)a.setAttribute('href',m[1]+'.html?v='+v+(m[3]||''))})})();</script>
 <script>
-(function(){var f=document.querySelector('#tastetest .tt-frame');if(!f)return;var v=f.querySelector('video'),b=f.querySelector('.tt-play');
-function go(){f.classList.add('playing');v.controls=true;v.play();}
-b.addEventListener('click',go);v.addEventListener('click',function(){if(!v.controls)go();});})();
+(function(){var f=document.querySelector('#tastetest .tt-frame');if(!f)return;
+var m=document.createElement('div');m.className='ij-vmodal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','IndoJack founder video');
+m.innerHTML='<button class="ij-vclose" type="button" aria-label="Close video">&times;</button><video controls playsinline preload="none" poster="img/founder-interview-poster.jpg" src="founder-interview.mp4"></video>';
+document.body.appendChild(m);var v=m.querySelector('video');
+function open(){m.classList.add('open');document.documentElement.style.overflow='hidden';v.play();}
+function close(){v.pause();m.classList.remove('open');document.documentElement.style.overflow='';}
+f.addEventListener('click',open);
+m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('ij-vclose'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close();});})();
 </script>
 </body>
 </html>
