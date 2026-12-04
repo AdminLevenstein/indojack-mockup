@@ -1,0 +1,494 @@
+<!-- IndoJack Kickstarter bridge page. Paste this whole block into a Squarespace Code Block (HTML mode) on /kickstarter.
+     When the campaign is live: change the href of the two .ijk-cta links from "#notify" to the Kickstarter project URL
+     and the button text to "Back IndoJack on Kickstarter". GTM tracks clicks on links to kickstarter.com. -->
+<!-- Page-only: hide the Squarespace header/footer and let the block run full width (same as Home 2026). -->
+<style>#header,header.header,.header-announcement-bar-wrapper,#footer-sections,footer.sections{display:none!important}
+.page-section .content-wrapper{padding-top:0!important;padding-bottom:0!important}
+#ijk{width:100vw;margin-left:calc(50% - 50vw);}
+.newsletter-block{background:#FAF6EF;border:4px solid #111;box-shadow:9px 9px 0 #F6E27A;padding:44px 6vw!important;max-width:900px;margin:0 auto 64px!important;}
+.newsletter-block h2,.newsletter-block .newsletter-form-header-title{font-family:'Luckiest Guy','Acme',cursive!important;font-style:italic!important;font-weight:400!important;color:#2E2710!important;font-size:clamp(2rem,3.6vw,3rem)!important;line-height:1.05!important;}
+.newsletter-block p,.newsletter-block .newsletter-form-header-description,.newsletter-block .newsletter-form-footnote{font-family:'Josefin Sans',Helvetica,Arial,sans-serif!important;font-weight:300!important;color:#2E2710!important;}
+.newsletter-block input{font-family:'Josefin Sans',Helvetica,Arial,sans-serif!important;border:2.5px solid #111!important;border-radius:0!important;min-height:52px;}
+.newsletter-block button,.newsletter-block .newsletter-form-button{background:#F6E27A!important;color:#111!important;border:2.5px solid #111!important;border-radius:0!important;box-shadow:4px 4px 0 #111;font-family:'Luckiest Guy','Acme',cursive!important;font-style:italic;font-size:18px!important;letter-spacing:.03em;min-height:52px;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Acme&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+#ijk{--brown:#5C391E;--ink:#2E2710;--gold:#C9A04A;--comic:#F6E27A;--beige:#FAF6EF;--hero-fill:#FDBD1C;--hero-line:#6B1803;--hero-shadow:#3A0601;
+ font-family:'Josefin Sans',-apple-system,Helvetica,Arial,sans-serif;font-weight:300;color:var(--ink);background:#fff;font-size:19px;line-height:1.6;
+ -webkit-text-size-adjust:100%;box-sizing:border-box;overflow-x:hidden;}
+#ijk *{box-sizing:border-box;}
+#ijk a{color:var(--brown);}
+#ijk .ijk-wrap{max-width:1100px;margin:0 auto;padding:0 6vw;}
+#ijk .ijk-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 6vw;max-width:1100px;margin:0 auto;}
+#ijk .ijk-bar img{height:58px;width:auto;display:block;}
+#ijk .ijk-bar a.ijk-home{font-family:'Acme',cursive;color:var(--ink);text-decoration:none;font-size:18px;min-height:44px;display:inline-flex;align-items:center;}
+#ijk .ijk-note{background:var(--comic);border-top:2.5px solid #111;border-bottom:2.5px solid #111;text-align:center;font-family:'Acme',cursive;font-size:18px;padding:10px 16px;color:#111;}
+#ijk .ijk-hero{background:var(--beige);padding:56px 0 64px;}
+#ijk .ijk-hero .ijk-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;}
+#ijk h1{font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-weight:400;text-transform:uppercase;font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1;margin:0 0 22px;color:var(--hero-fill);
+ -webkit-text-stroke:2px var(--hero-line);paint-order:stroke fill;text-shadow:4px 4px 0 var(--hero-shadow);letter-spacing:.01em;}
+#ijk h2{font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-weight:400;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;margin:0 0 18px;color:var(--ink);}
+#ijk h3{font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-weight:400;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.05;margin:0;color:var(--comic);}
+#ijk p{margin:0 0 16px;}
+#ijk .ijk-sub{font-size:21px;max-width:34em;}
+#ijk .ijk-jack{width:100%;max-width:380px;height:auto;display:block;margin:0 auto;}
+#ijk .ijk-cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 30px;background:var(--comic);color:#111;border:2.5px solid #111;box-shadow:4px 4px 0 #111;
+ font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-size:20px;letter-spacing:.03em;text-decoration:none;transform:rotate(-1.5deg);transition:transform .2s;}
+#ijk .ijk-cta:hover{transform:rotate(1deg) scale(1.04);color:#111;}
+#ijk .ijk-toc{display:flex;flex-wrap:wrap;gap:10px 24px;margin:22px 0 0;padding:0;list-style:none;font-family:'Acme',cursive;font-size:18px;}
+#ijk .ijk-toc a{color:var(--ink);text-decoration:underline;min-height:44px;display:inline-flex;align-items:center;}
+#ijk section{padding:72px 0;scroll-margin-top:40px;}
+#ijk .ijk-center{text-align:center;}
+#ijk .ijk-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin:40px 0 28px;}
+#ijk .ijk-tier{position:relative;background:#3B2414;color:#fff;border:4px solid #111;box-shadow:9px 9px 0 var(--comic);padding:34px 28px;display:flex;flex-direction:column;}
+#ijk .ijk-price{font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-size:3.2rem;line-height:1;margin:14px 0 14px;color:#fff;}
+#ijk .ijk-tier ul{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.18);flex:1;}
+#ijk .ijk-tier li{margin:0 0 8px;padding-left:22px;position:relative;}
+#ijk .ijk-tier li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:9px;border:2px solid var(--comic);border-radius:50%;}
+#ijk .ijk-flag{position:absolute;top:-18px;left:50%;transform:translateX(-50%) rotate(-1.5deg);background:var(--comic);color:#111;border:2.5px solid #111;box-shadow:3px 3px 0 #111;font-family:'Acme',cursive;font-size:16px;padding:4px 14px;white-space:nowrap;}
+#ijk .ijk-fine{font-size:16px;color:#5a5141;}
+#ijk .ijk-why{background:var(--beige);}
+#ijk .ijk-why .ijk-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+#ijk .ijk-photo{background:#fff;border:4px solid #111;box-shadow:9px 9px 0 var(--comic);}
+#ijk .ijk-photo img{display:block;width:100%;height:auto;}
+#ijk .ijk-eyebrow{font-family:'Acme',cursive;font-size:19px;margin:0 0 6px;color:var(--brown);}
+#ijk details{border:3px solid #111;background:#fff;margin:0 0 14px;box-shadow:5px 5px 0 var(--comic);}
+#ijk summary{cursor:pointer;list-style:none;padding:16px 20px;font-family:'Acme',cursive;font-size:20px;min-height:44px;display:flex;align-items:center;gap:12px;}
+#ijk summary::-webkit-details-marker{display:none;}
+#ijk summary::before{content:"\25B8";transition:transform .2s;}
+#ijk details[open] summary::before{transform:rotate(90deg);}
+#ijk details .ijk-ans{padding:0 20px 16px 44px;margin:0;}
+#ijk .ijk-faq{max-width:820px;margin:0 auto;text-align:left;}
+#ijk .ijk-top{display:inline-flex;align-items:center;min-height:44px;float:right;margin:18px 0 0;padding:8px 16px;font-family:'Acme',cursive;font-size:15px;color:#111;background:#fff;border:2px solid #111;text-decoration:none;}
+#ijk .ijk-clear{clear:both;}
+#ijk .ijk-disc{font-size:14px;color:#5a5141;text-align:center;padding:28px 6vw 40px;max-width:900px;margin:0 auto;}
+#ijk .ijk-gotop{position:fixed;right:18px;bottom:18px;z-index:60;display:none;min-width:48px;min-height:48px;padding:10px 14px;background:var(--comic);color:#111;border:2.5px solid #111;box-shadow:4px 4px 0 #111;
+ font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-size:18px;cursor:pointer;}
+@media (max-width:900px){#ijk .ijk-tiers{grid-template-columns:1fr;gap:40px;max-width:460px;margin-left:auto;margin-right:auto;}}
+@media (max-width:768px){#ijk{font-size:17px;}#ijk .ijk-hero{padding:36px 0 44px;}#ijk .ijk-hero .ijk-wrap,#ijk .ijk-why .ijk-wrap{grid-template-columns:1fr;gap:28px;}
+ #ijk .ijk-jack{max-width:240px;}#ijk section{padding:52px 0;}#ijk .ijk-sub{font-size:18px;}#ijk .ijk-bar img{height:46px;}#ijk .ijk-note{font-size:16px;}}
+@media (max-width:480px){#ijk{font-size:16px;}#ijk h1{-webkit-text-stroke:1.5px var(--hero-line);text-shadow:3px 3px 0 var(--hero-shadow);}#ijk .ijk-price{font-size:2.7rem;}#ijk .ijk-cta{width:100%;}}
+</style>
+<style>
+#ijk .ijh { --brown: #5C391E; --ink: #2E2710; --kraft: #D0AF82; --white: #FFFFFF; --beige: #FFFFFF; --gold: #C9A04A; --comic: #F6E27A; --serif: 'Acme','Comic Sans MS',cursive; --sans: 'Josefin Sans',-apple-system,Helvetica,Arial,sans-serif; --body-w: 300; --g: 10vw; --left-g: 10vw; --section-space: 10vw; --hand: 'Acme','Comic Sans MS',cursive; font-family: var(--sans); font-weight: var(--body-w); color: var(--ink); }
+#ijk .ijh img { display: block; max-width: 100%; }
+#ijk .ijh a { color: inherit; }
+#ijk .ijh .plan-name, #ijk .ijh .price, #ijk .ijh .join, #ijk .ijh .logo { font-style: italic; }
+#ijk .ijh .wrap { margin: 0px; padding:24px var(--g);padding-left:var(--left-g); }
+#ijk .ijh .nav { position: absolute; top: 0px; left: 0px; right: 0px; z-index: 8; display: flex; align-items: center; justify-content: space-between; padding:24px var(--g);padding-left:var(--left-g); }
+#ijk .ijh .logo { font-family: var(--serif); font-size: 1.7rem; text-decoration: none; color: rgb(255, 255, 255); line-height: 1; }
+#ijk .ijh .logo img { display: block; height: clamp(40px, 3.6vw, 58px); width: auto; filter: drop-shadow(rgba(0, 0, 0, 0.35) 0px 2px 6px); }
+#ijk .ijh .nav ul { list-style: none; display: flex; gap: 26px; margin: 0px; padding: 0px; position: absolute; left: 50%; transform: translateX(-50%); }
+#ijk .ijh .nav ul a { display: inline-block; background: var(--comic); color: rgb(17, 17, 17); border: 2.5px solid rgb(17, 17, 17); box-shadow: rgb(17, 17, 17) 3px 3px 0px; padding: 7px 14px; font-family: var(--hand); font-style: italic; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 0.95rem; text-decoration: none; transform: rotate(-1.5deg); transition: transform 0.2s, box-shadow 0.2s; }
+#ijk .ijh .nav ul li:nth-child(2) a { transform: rotate(1.2deg); }
+#ijk .ijh .nav ul a:hover { transform: rotate(0deg) translate(-2px, -2px); box-shadow: rgb(17, 17, 17) 5px 5px 0px; }
+#ijk .ijh .shop { position: relative; display: inline-grid; place-items: center; width: 158px; height: 94px; color: rgb(17, 17, 17); text-decoration: none; font-family: var(--hand); font-style: italic; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.05rem; transform: rotate(-3deg); transition: transform 0.2s; }
+#ijk .ijh .shop svg { position: absolute; inset: 0px; width: 100%; height: 100%; overflow: visible; }
+#ijk .ijh .shop span { position: relative; top: -4px; left: 6px; }
+#ijk .ijh .shop:hover { transform: rotate(2deg) scale(1.06); }
+#ijk .ijh .burger { display: none; background: none; border: 0px; color: rgb(255, 255, 255); font-size: 1.6rem; cursor: pointer; }
+#ijk .ijh .torn-t, #ijk .ijh .torn-b, #ijk .ijh .torn-tb { mask-repeat: repeat-x, no-repeat, repeat-x; }
+#ijk .ijh .torn-t { mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjcwIiB2aWV3Qm94PSIwIDAgMTYwMCA3MCI+PHBhdGggZD0iTTAgNzAgTDAuMCA0My44IEwxNS4wIDUwLjMgTDI1LjAgNDYuOSBMNDIuMCA1My4yIEw1My4wIDUwLjMgTDcxLjAgNTMuMyBMODguMCA0OS45IEwxMDUuMCA0Ny45IEwxMjEuMCA0Mi4wIEwxMzUuMCA0MS4zIEwxNDEuMCA0Mi41IEwxNTQuMCAzNi4yIEwxNzIuMCAzOS42IEwxODEuMCA0Mi4zIEwxOTcuMCAzNi4wIEwyMDMuMCA0Mi4xIEwyMTEuMCAzOS42IEwyMTguMCAzOS41IEwyMjkuMCA0My43IEwyNDIuMCA0MC44IEwyNTEuMCA0OC4xIEwyNjMuMCA0NS45IEwyNzcuMCA0Ny40IEwyODQuMCA0My42IEwyOTkuMCA0MS45IEwzMDguMCA0Ny42IEwzMTQuMCA0My44IEwzMzEuMCAzOS4yIEwzNDAuMCA0NC44IEwzNTIuMCA0MC41IEwzNjIuMCAzOC42IEwzNzAuMCA0MC41IEwzODguMCAzOS41IEw0MDAuMCA0NC4xIEw0MDguMCA0My4zIEw0MjYuMCA1My40IEw0NDQuMCA1NS4zIEw0NTEuMCA1My40IEw0NTkuMCA1OC4wIEw0NzQuMCA2NC40IEw0ODkuMCA2NC4yIEw1MDIuMCA2Mi4xIEw1MTAuMCA2MS45IEw1MTguMCA2My4yIEw1MjQuMCA2Ni4zIEw1MzAuMCA1OS41IEw1MzkuMCA2NC4xIEw1NTcuMCA1OC45IEw1NjYuMCA1NC40IEw1NzQuMCA1OS4wIEw1ODIuMCA1Ni45IEw1OTIuMCA0OS42IEw2MDMuMCA1MC4zIEw2MTIuMCA0OS4yIEw2MjYuMCA0Ny44IEw2NDIuMCA0Ni4yIEw2NTguMCA0MS45IEw2NjcuMCA0Ny40IEw2NzUuMCA0My42IEw2OTIuMCA0NC41IEw3MDEuMCAzOS40IEw3MTMuMCA0MC4zIEw3MjMuMCA0MS4wIEw3MjkuMCA0MC44IEw3NDAuMCA0MC4wIEw3NTIuMCAzMi44IEw3NjAuMCAzNi41IEw3NjguMCAzMi4zIEw3NzguMCAzMS42IEw3ODUuMCAyNC44IEw3OTYuMCAyMC44IEw4MDYuMCAyMy45IEw4MjEuMCAxOC4yIEw4MzYuMCAxOC45IEw4NDIuMCAxNC45IEw4NTcuMCAxNC40IEw4NzMuMCAxNS42IEw4OTAuMCAxOS40IEw5MDEuMCAyMi41IEw5MDguMCAyMS4yIEw5MTguMCAyMi4yIEw5MjkuMCAyNC41IEw5MzkuMCAzMC41IEw5NTIuMCAyNy42IEw5NjkuMCAzMi41IEw5ODAuMCAyNi41IEw5ODguMCAzMS43IEwxMDAxLjAgMjcuNiBMMTAxNC4wIDI1LjggTDEwMzEuMCAyNC4wIEwxMDM5LjAgMjEuNyBMMTA0NS4wIDI4LjAgTDEwNTUuMCAyMS4xIEwxMDYxLjAgMjIuMSBMMTA3OC4wIDI1LjkgTDEwODkuMCAyMS41IEwxMTAxLjAgMjAuNSBMMTEwNy4wIDI1LjYgTDExMjEuMCAyNC41IEwxMTM5LjAgMjcuMyBMMTE1MS4wIDMwLjIgTDExNjIuMCAyNi45IEwxMTc0LjAgMjkuOCBMMTE4OS4wIDIzLjMgTDExOTUuMCAyNC41IEwxMjA4LjAgMjQuOCBMMTIxNC4wIDE4LjggTDEyMzEuMCAyMC43IEwxMjM5LjAgMTIuNCBMMTI1NC4wIDEyLjAgTDEyNjMuMCAxMC4zIEwxMjcwLjAgNS40IEwxMjg4LjAgNy41IEwxMjk3LjAgMy4wIEwxMzEwLjAgNi4xIEwxMzIxLjAgOC42IEwxMzM1LjAgOS44IEwxMzQ2LjAgNC44IEwxMzYwLjAgMTMuMCBMMTM3MC4wIDguNiBMMTM4OC4wIDE4LjkgTDE0MDEuMCAxNy4yIEwxNDA4LjAgMTguOCBMMTQyMy4wIDE5LjYgTDE0NDAuMCAyMC41IEwxNDU4LjAgMjMuOSBMMTQ3Ni4wIDE5LjkgTDE0ODcuMCAyMS41IEwxNDk3LjAgMjYuMyBMMTUwMy4wIDI0LjAgTDE1MTUuMCAyNS4yIEwxNTIyLjAgMzEuMCBMMTUzMS4wIDMxLjcgTDE1NDIuMCAzNC4wIEwxNTU2LjAgMzUuOCBMMTU3MS4wIDM4LjYgTDE1ODIuMCA0NC44IEwxNTkwLjAgNDMuNiBMMTYwMC4wIDQzLjggTDE2MDAgNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg=="), linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0)); mask-size: 1600px 70px, 100% calc(100% - 68px); mask-position: var(--tx,0px) top,bottom; mask-repeat: repeat-x, no-repeat; }
+#ijk .ijh footer { --tx: -900px; }
+#ijk .ijh { --cream: #FAF6EF; --tear: 68px; }
+@keyframes ijWiggle { 
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-3deg); }
+  40% { transform: rotate(3deg); }
+  60% { transform: rotate(-2deg); }
+  80% { transform: rotate(1.5deg); }
+}
+@keyframes ijWiggleSoft { 
+  0%, 100% { transform: rotate(0deg) translateX(0px); }
+  25% { transform: rotate(-1deg) translateX(-3px); }
+  50% { transform: rotate(1deg) translateX(3px); }
+  75% { transform: rotate(-0.6deg) translateX(-2px); }
+}
+#ijk .ijh .btn:hover, #ijk .ijh .nav ul a:hover, #ijk .ijh .shop:hover, #ijk .ijh .logo:hover, #ijk .ijh .cred .item:hover, #ijk .ijh .flag:hover, #ijk .ijh .news button:hover, #ijk .ijh .step .n:hover { animation: 0.55s ease-in-out 0s infinite normal none running ijWiggle; }
+#ijk .ijh .logo { display: inline-block; }
+#ijk .ijh footer { background: var(--brown); color: rgb(217, 205, 180); padding: var(--section-space) 0; }
+#ijk .ijh footer .bigrow { margin: 0px 0px 50px; }
+#ijk .ijh footer .big { font-family: var(--hand); font-style: italic; font-weight: 700; font-size: 14vw; line-height: 0.85; color: var(--comic); -webkit-text-stroke: 0.03em rgb(17, 17, 17); paint-order: stroke; text-shadow: rgb(0, 0, 0) 0.04em 0.04em 0px; margin: 0px; white-space: nowrap; display: block; text-align: center; text-align-last: auto; }
+#ijk .ijh footer .top { display: grid; grid-template-columns: minmax(0px, 2fr) repeat(3, minmax(0px, 1fr)); gap: 32px clamp(56px, 4vw, 76px); margin: 0px auto 30px; max-width: 1100px; }
+#ijk .ijh footer .join { font-family: var(--serif); font-size: clamp(1.8rem, 2.6vw, 2.3rem); color: rgb(255, 255, 255); margin: 0px 0px 20px; }
+#ijk .ijh footer ul { list-style: none; padding: 0px; margin: 0px; }
+#ijk .ijh footer li { margin-bottom: 10px; }
+#ijk .ijh footer a { text-decoration: none; }
+#ijk .ijh footer a:hover { color: rgb(255, 255, 255); }
+#ijk .ijh footer .fco { grid-column: 2 / -1; }
+#ijk .ijh footer .fco ul { columns: 2; column-gap: clamp(56px, 4vw, 76px); }
+#ijk .ijh footer .fco li { break-inside: avoid; }
+#ijk .ijh .news { display: flex; gap: 12px; max-width: 420px; }
+#ijk .ijh .news input { flex: 1 1 0%; min-width: 0px; padding: 12px 14px; border: 2.5px solid rgb(17, 17, 17); box-shadow: rgb(17, 17, 17) 3px 3px 0px; background: rgb(255, 255, 255); color: rgb(17, 17, 17); font-family: var(--hand); font-style: italic; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1rem; transform: rotate(-1deg); }
+#ijk .ijh .news input::placeholder { color: rgb(119, 119, 119); }
+#ijk .ijh .news button { background: var(--comic); color: rgb(17, 17, 17); border: 2.5px solid rgb(17, 17, 17); box-shadow: rgb(17, 17, 17) 3px 3px 0px; padding: 0px 20px; font-family: var(--hand); font-style: italic; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1rem; cursor: pointer; transform: rotate(1.5deg); transition: transform 0.2s, box-shadow 0.2s; }
+#ijk .ijh .news button:hover { transform: rotate(0deg) translate(-2px, -2px); box-shadow: rgb(17, 17, 17) 5px 5px 0px; }
+#ijk .ijh footer .legal { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.85rem; opacity: 0.7; border-top: 1px solid rgb(74, 66, 48); padding-top: 24px; }
+#ijk .ijh h1, #ijk .ijh h2, #ijk .ijh h3, #ijk .ijh .join, #ijk .ijh .notes-row li { text-shadow: rgba(246, 226, 122, 0.5) 0.045em 0.045em 0px; }
+#ijk .ijh .split p:not(.fine), #ijk .ijh details .body, #ijk .ijh summary, #ijk .ijh .taste .say-it, #ijk .ijh .facts div, #ijk .ijh .sub .lead, #ijk .ijh .step p, #ijk .ijh .ticks li, #ijk .ijh .plan-sub, #ijk .ijh .meta, #ijk .ijh footer li, #ijk .ijh .btn { font-size: 19px; }
+@media (min-width: 901px){
+#ijk .ijh footer { padding: calc(90px + 5vw) 0px 5vw; }
+}
+@media (max-width: 900px){
+#ijk .ijh .wrap { padding: 0px 10vw; }
+#ijk .ijh { --left-g: 10vw; --g: 10vw; }
+#ijk .ijh .nav { padding: 18px 10vw; }
+#ijk .ijh .nav ul, #ijk .ijh .shop { display: none; }
+#ijk .ijh .burger { display: block; }
+#ijk .ijh .nav.open { background: rgba(29, 20, 11, 0.96); flex-wrap: wrap; }
+#ijk .ijh .nav.open ul { display: flex; position: static; transform: none; flex-direction: column; align-items: flex-start; gap: 16px; width: 100%; padding: 24px 0px 8px; }
+#ijk .ijh .nav.open .shop { display: inline-flex; margin-top: 14px; }
+#ijk .ijh footer .top { grid-template-columns: 1fr 1fr; }
+#ijk .ijh footer .top > div:first-child { grid-column: 1 / -1; }
+#ijk .ijh footer .fco { grid-column: 1 / -1; }
+}
+@media (max-width: 900px){
+#ijk .ijh .torn-t { mask-size: 900px 40px, 100% calc(100% - 39px); }
+#ijk .ijh footer { padding: 100px 0px 56px !important; }
+#ijk .ijh { --tear: 39px; }
+#ijk .ijh footer .top { grid-template-columns: auto auto auto; justify-content: space-between; column-gap: 12px; margin-left: 0px; }
+#ijk .ijh footer .top > div:first-child { grid-column: 1 / -1; }
+#ijk .ijh footer li { font-size: 16px; white-space: nowrap; }
+}
+@media (min-width: 901px){
+#ijk .ijh footer .top { grid-template-columns: auto auto auto auto; column-gap: clamp(70px, 7vw, 130px); width: fit-content; max-width: 100%; margin: 0px auto 30px; }
+}
+#ijk .ijh footer { position: relative; overflow: hidden; }
+#ijk .ijh footer::before { content: ""; position: absolute; inset: 0px; z-index: 0; pointer-events: none; background: url("https://adminlevenstein.github.io/indojack-mockup/img/map-treasure-nox.svg") center center / cover no-repeat; opacity: 0.16; }
+#ijk .ijh footer .wrap { position: relative; z-index: 1; }
+#ijk .ijh footer.torn-t { margin-top: calc(-1 * var(--tear)); z-index: 3; }
+@media (max-width: 900px){
+#ijk .ijh .nav { flex-wrap: wrap; align-items: center; }
+#ijk .ijh .nav .logo img { height: 52px; }
+#ijk .ijh .nav.open { position: fixed; inset: 0px; z-index: 90; background: rgba(36, 23, 12, 0.97); align-content: flex-start; padding: 18px 7vw 40px; }
+#ijk .ijh .nav.open ul { flex-direction: column; align-items: flex-start; gap: 20px; width: 100%; padding: 40px 0px 10px; margin: 0px; display: flex !important; position: static !important; transform: none !important; }
+#ijk .ijh .nav.open ul a { font-size: 1.3rem; padding: 10px 18px; }
+#ijk .ijh .nav.open .shop { margin: 26px 0px 0px -6px; width: 180px; height: 107px; display: inline-grid !important; }
+#ijk .ijh .nav.open .shop span { top: -5px; left: 8px; font-size: 1.2rem; }
+#ijk .ijh .nav.open .burger { position: absolute; top: 22px; right: 7vw; font-size: 1.8rem; }
+}
+@media (prefers-reduced-motion: reduce){
+#ijk .ijh * { animation: auto ease 0s 1 normal none running none !important; transition: none !important; }
+}
+#ijk .ijh h1, #ijk .ijh h1 .w, #ijk .ijh h2, #ijk .ijh h3, #ijk .ijh .serif, #ijk .ijh .plan-name, #ijk .ijh .price, #ijk .ijh footer .big, #ijk .ijh .ij-word, #ijk .ijh .ctitle b, #ijk .ijh footer .join { letter-spacing: 0.02em; font-family: "Luckiest Guy", cursive !important; font-style: normal !important; font-weight: 400 !important; }
+html[data-hf="rye"] #ijk .ijh h1 .w, #ijk .ijh h1 .w, #ijk .ijh h2, #ijk .ijh h3, #ijk .ijh .serif, #ijk .ijh .plan-name, #ijk .ijh .price, #ijk .ijh footer .big, #ijk .ijh .ij-word, #ijk .ijh .ctitle b, #ijk .ijh footer .join { paint-order: stroke; filter: drop-shadow(rgb(58, 6, 1) 0.02em 0.02em 0px) drop-shadow(rgb(58, 6, 1) 0.02em 0.02em 0px) drop-shadow(rgb(58, 6, 1) 0.02em 0.02em 0px) drop-shadow(rgb(46, 7, 2) 0.02em 0.02em 0px); background: linear-gradient(rgb(253, 207, 45) 0%, rgb(253, 199, 36) 25%, rgb(253, 189, 28) 50%, rgb(253, 169, 17) 75%, rgb(253, 155, 9) 100%) text !important; -webkit-text-fill-color: transparent !important; color: transparent !important; -webkit-text-stroke: 0.045em rgb(107, 24, 3) !important; text-shadow: none !important; }
+#ijk .ijh h1 .w, #ijk .ijh h1 em, #ijk .ijh h2, #ijk .ijh h3, #ijk .ijh h2 em, #ijk .ijh h3 em, #ijk .ijh .serif, #ijk .ijh .plan-name, #ijk .ijh .price, #ijk .ijh footer .big, #ijk .ijh .ij-word, #ijk .ijh .ctitle b, #ijk .ijh footer .join { font-style: italic !important; }
+#ijk .ijh h1 .w, #ijk .ijh h2, #ijk .ijh h3, #ijk .ijh .serif, #ijk .ijh .plan-name, #ijk .ijh .price, #ijk .ijh footer .big, #ijk .ijh .ij-word, #ijk .ijh .ctitle b, #ijk .ijh footer .join{ -webkit-box-decoration-break: clone; box-decoration-break: clone; padding-right: 0.35em !important; margin-right: -0.35em !important; padding-top: 0.12em !important; padding-bottom: 0.1em !important; }
+#ijk .ijh footer .join { margin-bottom: 26px !important; }
+#ijk .ijh .ijtop { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; background: rgb(246, 226, 122); color: rgb(17, 17, 17); border: 2.5px solid rgb(17, 17, 17); box-shadow: rgb(17, 17, 17) 4px 4px 0px; font-family: "Luckiest Guy", Acme, cursive; font-style: italic; font-size: 15px; letter-spacing: 0.04em; line-height: 1; cursor: pointer; transform: rotate(-2deg) translateY(16px); opacity: 0; pointer-events: none; transition: opacity 0.25s, transform 0.25s; }
+#ijk .ijh .ijtop:hover { transform: rotate(-2deg) translateY(-2px); box-shadow: rgb(17, 17, 17) 5px 6px 0px; }
+#ijk .ijh .ijtop span { font-size: 18px; font-style: normal; }
+@media (max-width: 480px){
+#ijk .ijh .ijtop { right: 12px; bottom: 12px; font-size: 13px; padding: 9px 13px; }
+}
+#ijk .ijh .nav ul li:nth-child(3) a { transform: rotate(-1deg); }
+@media (max-width: 900px){
+#ijk .ijh .nav.open .shop { width: 234px !important; height: 139px !important; margin: 30px 0px 0px -8px !important; }
+#ijk .ijh .nav.open .shop span { font-size: 1.56rem !important; top: -6px !important; left: 10px !important; }
+}
+@media (max-width: 900px){
+#ijk .ijh .burger, #ijk .ijh .nav.open .burger { align-items: center; gap: 6px; min-height: 34px; border-radius: 999px; color: rgb(255, 255, 255); line-height: 1; display: inline-flex !important; padding: 0px 12px !important; border: 2px solid rgb(255, 255, 255) !important; background: rgba(0, 0, 0, 0.28) !important; font-size: 13px !important; }
+#ijk .ijh .burger i { font-style: normal; font-size: 14px; }
+#ijk .ijh .burger b { font-family: "Josefin Sans", sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; position: relative; top: 1px; }
+#ijk .ijh .nav.open .burger { top: 18px !important; }
+}
+#ijk .ijh .shop .cart { display: none; }
+@media (min-width: 901px){
+#ijk .ijh .shop { align-items: center; gap: 8px; border-radius: 999px; background: rgb(246, 226, 122); letter-spacing: 0.04em; text-transform: uppercase; box-shadow: rgba(0, 0, 0, 0.35) 0px 4px 14px; transition: transform 0.15s, box-shadow 0.15s; display: inline-flex !important; width: auto !important; height: 50px !important; padding: 0px 24px !important; color: rgb(36, 23, 12) !important; font-family: "Josefin Sans", sans-serif !important; font-weight: 700 !important; font-style: normal !important; font-size: 17px !important; animation: auto ease 0s 1 normal none running none !important; transform: none !important; }
+#ijk .ijh .shop > svg:not(.cart) { display: none; }
+#ijk .ijh .shop .cart { display: block; position: static; width: 20px; height: 20px; flex: 0 0 auto; }
+#ijk .ijh .shop span { top: 1px !important; left: 0px !important; font-size: inherit !important; }
+#ijk .ijh .shop:hover { box-shadow: rgba(0, 0, 0, 0.4) 0px 7px 18px; transform: translateY(-2px) !important; animation: auto ease 0s 1 normal none running none !important; }
+}
+#ijk .ijh footer .ijk-disc{color:#fff;opacity:.85;font-size:14px;line-height:1.6;text-align:center;max-width:900px;margin:0 auto 26px;padding:0}
+#ijk .ijh .nav ul li{margin:0}
+#ijk .ijh .ijtop.show{opacity:1;pointer-events:auto;transform:rotate(-2deg)}
+</style>
+<div id="ijk">
+<!-- ===== Santa special edition (2026-12-04): animated sleigh hero, Vol 06 flipbook, full-page workshop ===== -->
+<style>
+#ijk .ijk-sky{position:relative;height:calc(100svh + 68px);min-height:560px;max-height:1068px;overflow:hidden;background:#132643;color:#fff}
+#ijk .ijk-scene{position:absolute;inset:0;overflow:hidden}
+#ijk .ijk-stage{position:absolute;left:0;top:0;width:1200px;height:896px;transform-origin:0 0}
+#ijk .ijk-stage>*{position:absolute;display:block;max-width:none}
+#ijk .ijk-stage .bg{left:0;top:0;width:1200px;height:896px;animation:ijkDrift 22s ease-in-out infinite alternate}
+#ijk .ijk-team{left:0;top:0;width:1200px;height:896px;animation:ijkFly 5.5s ease-in-out infinite}
+#ijk .ijk-team img{position:absolute;max-width:none}
+#ijk .ijk-team .sl{position:absolute;animation:ijkRock 3.2s ease-in-out infinite;transform-origin:50% 60%}
+#ijk .ijk-team .sl img{position:static;width:100%;display:block}
+#ijk .ijk-team .sack{position:absolute;left:58px;top:156px;width:150px;text-align:center;transform:rotate(-12deg);font-family:'Luckiest Guy','Acme',cursive;font-size:25px;line-height:.95;letter-spacing:.06em;color:#3B2410;opacity:.82;mix-blend-mode:multiply;pointer-events:none}
+#ijk .ijk-team .sack small{display:block;font-size:15px;letter-spacing:.18em}
+#ijk .ijk-team .dr{animation:ijkGallop .75s ease-in-out infinite}
+#ijk .ijk-stage .bd{animation:ijkBird 1.6s ease-in-out infinite;transform-origin:50% 60%}
+#ijk .ijk-stage .bd{animation:ijkBird 1.6s ease-in-out infinite}
+#ijk .ijk-stage .bd img{display:block}
+#ijk .ijk-stage .moon{left:505px;top:36px;width:184px;height:184px;border-radius:50%;box-shadow:0 0 60px 26px rgba(255,240,180,.35);animation:ijkGlow 4s ease-in-out infinite}
+#ijk .ijk-stage .puff{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,rgba(235,238,245,.75),rgba(235,238,245,0) 70%);animation:ijkPuff 6s linear infinite;opacity:0}
+#ijk .ijk-stage .tw{width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px rgba(255,255,255,.7);animation:ijkTw 2.4s ease-in-out infinite}
+#ijk .ijk-snow{position:absolute;inset:-10% 0 0 0;pointer-events:none;
+ background-image:radial-gradient(3px 3px at 20px 30px,#fff 50%,transparent 51%),radial-gradient(2px 2px at 120px 80px,#fff 50%,transparent 51%),radial-gradient(3px 3px at 200px 160px,rgba(255,255,255,.9) 50%,transparent 51%),radial-gradient(2px 2px at 60px 210px,#fff 50%,transparent 51%),radial-gradient(4px 4px at 160px 250px,rgba(255,255,255,.8) 50%,transparent 51%);
+ background-size:240px 280px;animation:ijkSnow 9s linear infinite;opacity:.85}
+#ijk .ijk-snow.s2{background-size:340px 360px;animation-duration:15s;opacity:.5;filter:blur(1px)}
+#ijk .ijk-skycopy{position:absolute;z-index:3;right:4vw;bottom:3.5vh;width:min(640px,48vw);background:rgba(14,20,40,.84);border:3px solid #111;box-shadow:8px 8px 0 var(--comic);padding:20px 26px 22px}
+#ijk .ijk-skyrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px}
+#ijk .ijk-skyrow .ijk-toc{margin:0;gap:4px 18px;font-size:17px}
+#ijk .ijk-skycopy h1{font-size:clamp(1.9rem,2.9vw,2.8rem);margin:0 0 10px}
+#ijk .ijk-skycopy .ijk-sub{color:#fff;font-size:18px;line-height:1.5;margin:0 0 14px}
+#ijk .ijk-skycopy .ijk-toc a{color:#fff}
+#ijk .ijk-ks{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:#F6E27A;color:#24170C;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:18px;letter-spacing:.02em;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35);border:0;transition:transform .2s}
+#ijk .ijk-ks span{text-transform:uppercase}
+#ijk .ijk-ks svg{flex:none}
+#ijk .ijk-ks:hover{transform:translateY(-2px);color:#24170C}
+#ijk .ijk-ks:active{transform:translateY(1px);box-shadow:0 2px 8px rgba(0,0,0,.35)}
+#ijk .ijk-ks[data-sx]{position:absolute;z-index:4;transform:translate(-50%,-50%);white-space:nowrap}
+#ijk .ijk-ks[data-sx]:hover{transform:translate(-50%,-50%) translateY(-2px)}
+#ijk .ijk-ks[data-sx]:active{transform:translate(-50%,-50%) translateY(1px)}
+#ijk .ijk-sky .ijh{position:absolute;inset:0 0 auto 0;z-index:6}
+#ijk .ijk-note{background:var(--comic);border-top:2.5px solid #111;border-bottom:2.5px solid #111;text-align:center;font-family:'Acme',cursive;font-size:18px;padding:10px 16px;color:#111}
+@keyframes ijkDrift{from{transform:scale(1)}to{transform:scale(1.035) translate(-8px,-6px)}}
+@keyframes ijkFly{0%,100%{transform:translate(0,0)}25%{transform:translate(16px,-14px)}50%{transform:translate(28px,-4px)}75%{transform:translate(10px,8px)}}
+@keyframes ijkRock{0%,100%{transform:rotate(0)}50%{transform:rotate(-1deg) translateY(-6px)}}
+@keyframes ijkGallop{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-9px) rotate(-.8deg)}}
+@keyframes ijkBird{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(10px,-12px) rotate(3deg)}}
+@keyframes ijkFlap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.86)}}
+@keyframes ijkGlow{0%,100%{box-shadow:0 0 50px 20px rgba(255,240,180,.28)}50%{box-shadow:0 0 80px 36px rgba(255,240,180,.45)}}
+@keyframes ijkPuff{0%{opacity:0;transform:translate(0,0) scale(.5)}15%{opacity:.8}100%{opacity:0;transform:translate(-30px,-120px) scale(2.2)}}
+@keyframes ijkTw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes ijkSnow{from{background-position:0 0,0 0,0 0,0 0,0 0}to{background-position:-40px 280px,-30px 280px,-50px 280px,-20px 280px,-60px 280px}}
+
+/* special edition comic */
+#ijk .ijk-se{background:var(--beige);background-image:radial-gradient(circle,rgba(17,17,17,.07) 1.5px,transparent 2px);background-size:18px 18px}
+/* torn map edge over the hero, same mask as the homepage */
+#ijk .ijk-torn{position:relative;z-index:5;margin-top:-68px;padding-top:140px;padding-bottom:150px;-webkit-mask-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjcwIiB2aWV3Qm94PSIwIDAgMTYwMCA3MCI+PHBhdGggZD0iTTAgNzAgTDAuMCA0My44IEwxNS4wIDUwLjMgTDI1LjAgNDYuOSBMNDIuMCA1My4yIEw1My4wIDUwLjMgTDcxLjAgNTMuMyBMODguMCA0OS45IEwxMDUuMCA0Ny45IEwxMjEuMCA0Mi4wIEwxMzUuMCA0MS4zIEwxNDEuMCA0Mi41IEwxNTQuMCAzNi4yIEwxNzIuMCAzOS42IEwxODEuMCA0Mi4zIEwxOTcuMCAzNi4wIEwyMDMuMCA0Mi4xIEwyMTEuMCAzOS42IEwyMTguMCAzOS41IEwyMjkuMCA0My43IEwyNDIuMCA0MC44IEwyNTEuMCA0OC4xIEwyNjMuMCA0NS45IEwyNzcuMCA0Ny40IEwyODQuMCA0My42IEwyOTkuMCA0MS45IEwzMDguMCA0Ny42IEwzMTQuMCA0My44IEwzMzEuMCAzOS4yIEwzNDAuMCA0NC44IEwzNTIuMCA0MC41IEwzNjIuMCAzOC42IEwzNzAuMCA0MC41IEwzODguMCAzOS41IEw0MDAuMCA0NC4xIEw0MDguMCA0My4zIEw0MjYuMCA1My40IEw0NDQuMCA1NS4zIEw0NTEuMCA1My40IEw0NTkuMCA1OC4wIEw0NzQuMCA2NC40IEw0ODkuMCA2NC4yIEw1MDIuMCA2Mi4xIEw1MTAuMCA2MS45IEw1MTguMCA2My4yIEw1MjQuMCA2Ni4zIEw1MzAuMCA1OS41IEw1MzkuMCA2NC4xIEw1NTcuMCA1OC45IEw1NjYuMCA1NC40IEw1NzQuMCA1OS4wIEw1ODIuMCA1Ni45IEw1OTIuMCA0OS42IEw2MDMuMCA1MC4zIEw2MTIuMCA0OS4yIEw2MjYuMCA0Ny44IEw2NDIuMCA0Ni4yIEw2NTguMCA0MS45IEw2NjcuMCA0Ny40IEw2NzUuMCA0My42IEw2OTIuMCA0NC41IEw3MDEuMCAzOS40IEw3MTMuMCA0MC4zIEw3MjMuMCA0MS4wIEw3MjkuMCA0MC44IEw3NDAuMCA0MC4wIEw3NTIuMCAzMi44IEw3NjAuMCAzNi41IEw3NjguMCAzMi4zIEw3NzguMCAzMS42IEw3ODUuMCAyNC44IEw3OTYuMCAyMC44IEw4MDYuMCAyMy45IEw4MjEuMCAxOC4yIEw4MzYuMCAxOC45IEw4NDIuMCAxNC45IEw4NTcuMCAxNC40IEw4NzMuMCAxNS42IEw4OTAuMCAxOS40IEw5MDEuMCAyMi41IEw5MDguMCAyMS4yIEw5MTguMCAyMi4yIEw5MjkuMCAyNC41IEw5MzkuMCAzMC41IEw5NTIuMCAyNy42IEw5NjkuMCAzMi41IEw5ODAuMCAyNi41IEw5ODguMCAzMS43IEwxMDAxLjAgMjcuNiBMMTAxNC4wIDI1LjggTDEwMzEuMCAyNC4wIEwxMDM5LjAgMjEuNyBMMTA0NS4wIDI4LjAgTDEwNTUuMCAyMS4xIEwxMDYxLjAgMjIuMSBMMTA3OC4wIDI1LjkgTDEwODkuMCAyMS41IEwxMTAxLjAgMjAuNSBMMTEwNy4wIDI1LjYgTDExMjEuMCAyNC41IEwxMTM5LjAgMjcuMyBMMTE1MS4wIDMwLjIgTDExNjIuMCAyNi45IEwxMTc0LjAgMjkuOCBMMTE4OS4wIDIzLjMgTDExOTUuMCAyNC41IEwxMjA4LjAgMjQuOCBMMTIxNC4wIDE4LjggTDEyMzEuMCAyMC43IEwxMjM5LjAgMTIuNCBMMTI1NC4wIDEyLjAgTDEyNjMuMCAxMC4zIEwxMjcwLjAgNS40IEwxMjg4LjAgNy41IEwxMjk3LjAgMy4wIEwxMzEwLjAgNi4xIEwxMzIxLjAgOC42IEwxMzM1LjAgOS44IEwxMzQ2LjAgNC44IEwxMzYwLjAgMTMuMCBMMTM3MC4wIDguNiBMMTM4OC4wIDE4LjkgTDE0MDEuMCAxNy4yIEwxNDA4LjAgMTguOCBMMTQyMy4wIDE5LjYgTDE0NDAuMCAyMC41IEwxNDU4LjAgMjMuOSBMMTQ3Ni4wIDE5LjkgTDE0ODcuMCAyMS41IEwxNDk3LjAgMjYuMyBMMTUwMy4wIDI0LjAgTDE1MTUuMCAyNS4yIEwxNTIyLjAgMzEuMCBMMTUzMS4wIDMxLjcgTDE1NDIuMCAzNC4wIEwxNTU2LjAgMzUuOCBMMTU3MS4wIDM4LjYgTDE1ODIuMCA0NC44IEwxNTkwLjAgNDMuNiBMMTYwMC4wIDQzLjggTDE2MDAgNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg=="),linear-gradient(#000,#000);mask-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjcwIiB2aWV3Qm94PSIwIDAgMTYwMCA3MCI+PHBhdGggZD0iTTAgNzAgTDAuMCA0My44IEwxNS4wIDUwLjMgTDI1LjAgNDYuOSBMNDIuMCA1My4yIEw1My4wIDUwLjMgTDcxLjAgNTMuMyBMODguMCA0OS45IEwxMDUuMCA0Ny45IEwxMjEuMCA0Mi4wIEwxMzUuMCA0MS4zIEwxNDEuMCA0Mi41IEwxNTQuMCAzNi4yIEwxNzIuMCAzOS42IEwxODEuMCA0Mi4zIEwxOTcuMCAzNi4wIEwyMDMuMCA0Mi4xIEwyMTEuMCAzOS42IEwyMTguMCAzOS41IEwyMjkuMCA0My43IEwyNDIuMCA0MC44IEwyNTEuMCA0OC4xIEwyNjMuMCA0NS45IEwyNzcuMCA0Ny40IEwyODQuMCA0My42IEwyOTkuMCA0MS45IEwzMDguMCA0Ny42IEwzMTQuMCA0My44IEwzMzEuMCAzOS4yIEwzNDAuMCA0NC44IEwzNTIuMCA0MC41IEwzNjIuMCAzOC42IEwzNzAuMCA0MC41IEwzODguMCAzOS41IEw0MDAuMCA0NC4xIEw0MDguMCA0My4zIEw0MjYuMCA1My40IEw0NDQuMCA1NS4zIEw0NTEuMCA1My40IEw0NTkuMCA1OC4wIEw0NzQuMCA2NC40IEw0ODkuMCA2NC4yIEw1MDIuMCA2Mi4xIEw1MTAuMCA2MS45IEw1MTguMCA2My4yIEw1MjQuMCA2Ni4zIEw1MzAuMCA1OS41IEw1MzkuMCA2NC4xIEw1NTcuMCA1OC45IEw1NjYuMCA1NC40IEw1NzQuMCA1OS4wIEw1ODIuMCA1Ni45IEw1OTIuMCA0OS42IEw2MDMuMCA1MC4zIEw2MTIuMCA0OS4yIEw2MjYuMCA0Ny44IEw2NDIuMCA0Ni4yIEw2NTguMCA0MS45IEw2NjcuMCA0Ny40IEw2NzUuMCA0My42IEw2OTIuMCA0NC41IEw3MDEuMCAzOS40IEw3MTMuMCA0MC4zIEw3MjMuMCA0MS4wIEw3MjkuMCA0MC44IEw3NDAuMCA0MC4wIEw3NTIuMCAzMi44IEw3NjAuMCAzNi41IEw3NjguMCAzMi4zIEw3NzguMCAzMS42IEw3ODUuMCAyNC44IEw3OTYuMCAyMC44IEw4MDYuMCAyMy45IEw4MjEuMCAxOC4yIEw4MzYuMCAxOC45IEw4NDIuMCAxNC45IEw4NTcuMCAxNC40IEw4NzMuMCAxNS42IEw4OTAuMCAxOS40IEw5MDEuMCAyMi41IEw5MDguMCAyMS4yIEw5MTguMCAyMi4yIEw5MjkuMCAyNC41IEw5MzkuMCAzMC41IEw5NTIuMCAyNy42IEw5NjkuMCAzMi41IEw5ODAuMCAyNi41IEw5ODguMCAzMS43IEwxMDAxLjAgMjcuNiBMMTAxNC4wIDI1LjggTDEwMzEuMCAyNC4wIEwxMDM5LjAgMjEuNyBMMTA0NS4wIDI4LjAgTDEwNTUuMCAyMS4xIEwxMDYxLjAgMjIuMSBMMTA3OC4wIDI1LjkgTDEwODkuMCAyMS41IEwxMTAxLjAgMjAuNSBMMTEwNy4wIDI1LjYgTDExMjEuMCAyNC41IEwxMTM5LjAgMjcuMyBMMTE1MS4wIDMwLjIgTDExNjIuMCAyNi45IEwxMTc0LjAgMjkuOCBMMTE4OS4wIDIzLjMgTDExOTUuMCAyNC41IEwxMjA4LjAgMjQuOCBMMTIxNC4wIDE4LjggTDEyMzEuMCAyMC43IEwxMjM5LjAgMTIuNCBMMTI1NC4wIDEyLjAgTDEyNjMuMCAxMC4zIEwxMjcwLjAgNS40IEwxMjg4LjAgNy41IEwxMjk3LjAgMy4wIEwxMzEwLjAgNi4xIEwxMzIxLjAgOC42IEwxMzM1LjAgOS44IEwxMzQ2LjAgNC44IEwxMzYwLjAgMTMuMCBMMTM3MC4wIDguNiBMMTM4OC4wIDE4LjkgTDE0MDEuMCAxNy4yIEwxNDA4LjAgMTguOCBMMTQyMy4wIDE5LjYgTDE0NDAuMCAyMC41IEwxNDU4LjAgMjMuOSBMMTQ3Ni4wIDE5LjkgTDE0ODcuMCAyMS41IEwxNDk3LjAgMjYuMyBMMTUwMy4wIDI0LjAgTDE1MTUuMCAyNS4yIEwxNTIyLjAgMzEuMCBMMTUzMS4wIDMxLjcgTDE1NDIuMCAzNC4wIEwxNTU2LjAgMzUuOCBMMTU3MS4wIDM4LjYgTDE1ODIuMCA0NC44IEwxNTkwLjAgNDMuNiBMMTYwMC4wIDQzLjggTDE2MDAgNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg=="),linear-gradient(#000,#000);-webkit-mask-size:1600px 70px,100% calc(100% - 68px);mask-size:1600px 70px,100% calc(100% - 68px);-webkit-mask-position:0 top,bottom;mask-position:0 top,bottom;-webkit-mask-repeat:repeat-x,no-repeat;mask-repeat:repeat-x,no-repeat}
+#ijk .ijk-se .ijk-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+#ijk .ijk-secover{display:block;position:relative;border:4px solid #111;box-shadow:10px 10px 0 #111;transform:rotate(-1.4deg);cursor:pointer;padding:0;background:#111;width:100%;transition:transform .25s}
+#ijk .ijk-secover:hover{transform:rotate(.6deg) scale(1.02)}
+#ijk .ijk-secover img{display:block;width:100%;height:auto}
+#ijk .ijk-secover .tag{position:absolute;left:-10px;top:-16px;background:var(--comic);border:2.5px solid #111;box-shadow:3px 3px 0 #111;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:17px;padding:4px 14px;color:#111;transform:rotate(-3deg)}
+#ijk .ijk-se h2{text-transform:uppercase}
+#ijk .ijk-se .ijk-vol{display:inline-block;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;background:#111;color:var(--comic);padding:4px 14px;transform:rotate(-2deg);margin:0 0 14px;font-size:18px}
+
+#ijk .ijh-foot{position:relative;z-index:8}
+#ijk .ijk-getbtn{text-align:center;margin:30px 0 0}
+#ijk .ijk-getr{text-align:center;white-space:nowrap;margin:76px 0 0;padding:0 3vw;font-size:clamp(1.6rem,3.7vw,3.9rem);line-height:1;text-transform:uppercase;color:#4A2A12;-webkit-text-stroke:0;text-shadow:.045em .045em 0 rgba(246,226,122,.9)}
+/* flipbook (same mechanics as The Adventure) */
+#ijk .ijk-fb{position:fixed;inset:0;z-index:9999;background:rgba(20,12,4,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:18px}
+#ijk .ijk-fb.open{display:flex}
+#ijk .ijk-book{position:relative;width:min(40vw,520px,calc((100svh - 150px)*.8));aspect-ratio:4/5;perspective:2400px;transition:transform .9s cubic-bezier(.4,.2,.2,1)}
+#ijk .ijk-book.opened{transform:translateX(50%)}
+#ijk .ijk-page{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.4,.2,.2,1);cursor:pointer}
+#ijk .ijk-page.flipped{transform:rotateY(-180deg)}
+#ijk .ijk-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:4px solid #111;box-shadow:10px 10px 0 rgba(0,0,0,.5);overflow:hidden;background:#FAF6EF}
+#ijk .ijk-face.back{transform:rotateY(180deg)}
+#ijk .ijk-face::after{content:"";position:absolute;top:0;bottom:0;left:0;width:22px;background:linear-gradient(90deg,rgba(0,0,0,.16),transparent);pointer-events:none;z-index:9}
+#ijk .ijk-sl{position:absolute;left:0;top:0;width:1080px;height:1350px;transform-origin:0 0;transform:scale(var(--k,.4));background-color:#FAF6EF;
+ background-image:radial-gradient(circle,rgba(17,17,17,.10) 1.7px,transparent 2.2px),radial-gradient(circle,rgba(17,17,17,.05) 1.2px,transparent 1.7px);background-size:18px 18px,18px 18px;background-position:0 0,9px 9px}
+#ijk .ijk-sl .fr{position:absolute;left:60px;width:934px;height:700px;border:8px solid #111;box-shadow:10px 10px 0 #111;overflow:hidden;background:#111;z-index:1}
+#ijk .ijk-sl .fr img{width:100%;height:100%;object-fit:cover;display:block}
+#ijk .ijk-sl svg{position:absolute;left:0;top:0;width:1080px;height:1350px;z-index:4;pointer-events:none;overflow:visible}
+#ijk .ijk-sl .bb{position:absolute;z-index:3;white-space:nowrap;background:#fff;border:5px solid #111;border-radius:36px;padding:16px 24px;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:46px;line-height:1.06;text-align:center;box-shadow:6px 6px 0 #111;color:#111}
+#ijk .ijk-sl .bb.bird{background:#F6E27A}
+#ijk .ijk-sl.cov img.c{position:absolute;max-width:none}
+#ijk .ijk-sl .band{position:absolute;left:60px;right:60px;top:60px;z-index:3;background:#F6E27A;border:6px solid #111;box-shadow:8px 8px 0 #111;padding:22px 28px 26px}
+#ijk .ijk-sl .band .v{display:inline-block;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:40px;background:#111;color:#F6E27A;padding:6px 20px;transform:rotate(-2deg);margin-bottom:10px}
+#ijk .ijk-sl .band .t{font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:84px;line-height:.98;color:#111}
+#ijk .ijk-sl .num{position:absolute;right:60px;bottom:52px;font-family:'Acme',cursive;font-style:italic;font-size:34px;color:#5C391E}
+#ijk .ijk-sl.end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center}
+#ijk .ijk-sl.end b{font-family:'Luckiest Guy','Acme',cursive;font-style:italic;font-weight:400;text-transform:uppercase;font-size:120px;line-height:1;color:#5C391E}
+#ijk .ijk-sl.end img{width:460px}
+#ijk .ijk-sl.end .ijk-ks{font-size:46px;min-height:120px;padding:0 60px;gap:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#ijk .ijk-sl.end .ijk-ks svg{width:46px;height:46px}
+#ijk .ijk-fbbar{display:flex;gap:14px;align-items:center}
+#ijk .ijk-fbbar button{background:var(--comic);color:#111;border:2.5px solid #111;box-shadow:3px 3px 0 #111;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:17px;padding:10px 18px;cursor:pointer;min-height:44px}
+#ijk .ijk-fbbar .pg{color:#fff;font-family:'Acme',cursive;font-style:italic;min-width:90px;text-align:center}
+#ijk .ijk-fbclose{position:absolute;top:3vw;right:3vw;background:var(--comic);border:2.5px solid #111;box-shadow:3px 3px 0 #111;width:52px;height:52px;font-size:1.3rem;cursor:pointer;color:#111}
+
+/* full-page workshop */
+#ijk .ijk-wake{--tr:68px;position:relative;z-index:6;height:calc(100svh + 2 * var(--tr));min-height:700px;margin-top:calc(-1 * var(--tr));overflow:hidden;background:#5A3A20;-webkit-mask-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjcwIiB2aWV3Qm94PSIwIDAgMTYwMCA3MCI+PHBhdGggZD0iTTAgNzAgTDAuMCA0My44IEwxNS4wIDUwLjMgTDI1LjAgNDYuOSBMNDIuMCA1My4yIEw1My4wIDUwLjMgTDcxLjAgNTMuMyBMODguMCA0OS45IEwxMDUuMCA0Ny45IEwxMjEuMCA0Mi4wIEwxMzUuMCA0MS4zIEwxNDEuMCA0Mi41IEwxNTQuMCAzNi4yIEwxNzIuMCAzOS42IEwxODEuMCA0Mi4zIEwxOTcuMCAzNi4wIEwyMDMuMCA0Mi4xIEwyMTEuMCAzOS42IEwyMTguMCAzOS41IEwyMjkuMCA0My43IEwyNDIuMCA0MC44IEwyNTEuMCA0OC4xIEwyNjMuMCA0NS45IEwyNzcuMCA0Ny40IEwyODQuMCA0My42IEwyOTkuMCA0MS45IEwzMDguMCA0Ny42IEwzMTQuMCA0My44IEwzMzEuMCAzOS4yIEwzNDAuMCA0NC44IEwzNTIuMCA0MC41IEwzNjIuMCAzOC42IEwzNzAuMCA0MC41IEwzODguMCAzOS41IEw0MDAuMCA0NC4xIEw0MDguMCA0My4zIEw0MjYuMCA1My40IEw0NDQuMCA1NS4zIEw0NTEuMCA1My40IEw0NTkuMCA1OC4wIEw0NzQuMCA2NC40IEw0ODkuMCA2NC4yIEw1MDIuMCA2Mi4xIEw1MTAuMCA2MS45IEw1MTguMCA2My4yIEw1MjQuMCA2Ni4zIEw1MzAuMCA1OS41IEw1MzkuMCA2NC4xIEw1NTcuMCA1OC45IEw1NjYuMCA1NC40IEw1NzQuMCA1OS4wIEw1ODIuMCA1Ni45IEw1OTIuMCA0OS42IEw2MDMuMCA1MC4zIEw2MTIuMCA0OS4yIEw2MjYuMCA0Ny44IEw2NDIuMCA0Ni4yIEw2NTguMCA0MS45IEw2NjcuMCA0Ny40IEw2NzUuMCA0My42IEw2OTIuMCA0NC41IEw3MDEuMCAzOS40IEw3MTMuMCA0MC4zIEw3MjMuMCA0MS4wIEw3MjkuMCA0MC44IEw3NDAuMCA0MC4wIEw3NTIuMCAzMi44IEw3NjAuMCAzNi41IEw3NjguMCAzMi4zIEw3NzguMCAzMS42IEw3ODUuMCAyNC44IEw3OTYuMCAyMC44IEw4MDYuMCAyMy45IEw4MjEuMCAxOC4yIEw4MzYuMCAxOC45IEw4NDIuMCAxNC45IEw4NTcuMCAxNC40IEw4NzMuMCAxNS42IEw4OTAuMCAxOS40IEw5MDEuMCAyMi41IEw5MDguMCAyMS4yIEw5MTguMCAyMi4yIEw5MjkuMCAyNC41IEw5MzkuMCAzMC41IEw5NTIuMCAyNy42IEw5NjkuMCAzMi41IEw5ODAuMCAyNi41IEw5ODguMCAzMS43IEwxMDAxLjAgMjcuNiBMMTAxNC4wIDI1LjggTDEwMzEuMCAyNC4wIEwxMDM5LjAgMjEuNyBMMTA0NS4wIDI4LjAgTDEwNTUuMCAyMS4xIEwxMDYxLjAgMjIuMSBMMTA3OC4wIDI1LjkgTDEwODkuMCAyMS41IEwxMTAxLjAgMjAuNSBMMTEwNy4wIDI1LjYgTDExMjEuMCAyNC41IEwxMTM5LjAgMjcuMyBMMTE1MS4wIDMwLjIgTDExNjIuMCAyNi45IEwxMTc0LjAgMjkuOCBMMTE4OS4wIDIzLjMgTDExOTUuMCAyNC41IEwxMjA4LjAgMjQuOCBMMTIxNC4wIDE4LjggTDEyMzEuMCAyMC43IEwxMjM5LjAgMTIuNCBMMTI1NC4wIDEyLjAgTDEyNjMuMCAxMC4zIEwxMjcwLjAgNS40IEwxMjg4LjAgNy41IEwxMjk3LjAgMy4wIEwxMzEwLjAgNi4xIEwxMzIxLjAgOC42IEwxMzM1LjAgOS44IEwxMzQ2LjAgNC44IEwxMzYwLjAgMTMuMCBMMTM3MC4wIDguNiBMMTM4OC4wIDE4LjkgTDE0MDEuMCAxNy4yIEwxNDA4LjAgMTguOCBMMTQyMy4wIDE5LjYgTDE0NDAuMCAyMC41IEwxNDU4LjAgMjMuOSBMMTQ3Ni4wIDE5LjkgTDE0ODcuMCAyMS41IEwxNDk3LjAgMjYuMyBMMTUwMy4wIDI0LjAgTDE1MTUuMCAyNS4yIEwxNTIyLjAgMzEuMCBMMTUzMS4wIDMxLjcgTDE1NDIuMCAzNC4wIEwxNTU2LjAgMzUuOCBMMTU3MS4wIDM4LjYgTDE1ODIuMCA0NC44IEwxNTkwLjAgNDMuNiBMMTYwMC4wIDQzLjggTDE2MDAgNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg=="),linear-gradient(#000,#000);mask-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjcwIiB2aWV3Qm94PSIwIDAgMTYwMCA3MCI+PHBhdGggZD0iTTAgNzAgTDAuMCA0My44IEwxNS4wIDUwLjMgTDI1LjAgNDYuOSBMNDIuMCA1My4yIEw1My4wIDUwLjMgTDcxLjAgNTMuMyBMODguMCA0OS45IEwxMDUuMCA0Ny45IEwxMjEuMCA0Mi4wIEwxMzUuMCA0MS4zIEwxNDEuMCA0Mi41IEwxNTQuMCAzNi4yIEwxNzIuMCAzOS42IEwxODEuMCA0Mi4zIEwxOTcuMCAzNi4wIEwyMDMuMCA0Mi4xIEwyMTEuMCAzOS42IEwyMTguMCAzOS41IEwyMjkuMCA0My43IEwyNDIuMCA0MC44IEwyNTEuMCA0OC4xIEwyNjMuMCA0NS45IEwyNzcuMCA0Ny40IEwyODQuMCA0My42IEwyOTkuMCA0MS45IEwzMDguMCA0Ny42IEwzMTQuMCA0My44IEwzMzEuMCAzOS4yIEwzNDAuMCA0NC44IEwzNTIuMCA0MC41IEwzNjIuMCAzOC42IEwzNzAuMCA0MC41IEwzODguMCAzOS41IEw0MDAuMCA0NC4xIEw0MDguMCA0My4zIEw0MjYuMCA1My40IEw0NDQuMCA1NS4zIEw0NTEuMCA1My40IEw0NTkuMCA1OC4wIEw0NzQuMCA2NC40IEw0ODkuMCA2NC4yIEw1MDIuMCA2Mi4xIEw1MTAuMCA2MS45IEw1MTguMCA2My4yIEw1MjQuMCA2Ni4zIEw1MzAuMCA1OS41IEw1MzkuMCA2NC4xIEw1NTcuMCA1OC45IEw1NjYuMCA1NC40IEw1NzQuMCA1OS4wIEw1ODIuMCA1Ni45IEw1OTIuMCA0OS42IEw2MDMuMCA1MC4zIEw2MTIuMCA0OS4yIEw2MjYuMCA0Ny44IEw2NDIuMCA0Ni4yIEw2NTguMCA0MS45IEw2NjcuMCA0Ny40IEw2NzUuMCA0My42IEw2OTIuMCA0NC41IEw3MDEuMCAzOS40IEw3MTMuMCA0MC4zIEw3MjMuMCA0MS4wIEw3MjkuMCA0MC44IEw3NDAuMCA0MC4wIEw3NTIuMCAzMi44IEw3NjAuMCAzNi41IEw3NjguMCAzMi4zIEw3NzguMCAzMS42IEw3ODUuMCAyNC44IEw3OTYuMCAyMC44IEw4MDYuMCAyMy45IEw4MjEuMCAxOC4yIEw4MzYuMCAxOC45IEw4NDIuMCAxNC45IEw4NTcuMCAxNC40IEw4NzMuMCAxNS42IEw4OTAuMCAxOS40IEw5MDEuMCAyMi41IEw5MDguMCAyMS4yIEw5MTguMCAyMi4yIEw5MjkuMCAyNC41IEw5MzkuMCAzMC41IEw5NTIuMCAyNy42IEw5NjkuMCAzMi41IEw5ODAuMCAyNi41IEw5ODguMCAzMS43IEwxMDAxLjAgMjcuNiBMMTAxNC4wIDI1LjggTDEwMzEuMCAyNC4wIEwxMDM5LjAgMjEuNyBMMTA0NS4wIDI4LjAgTDEwNTUuMCAyMS4xIEwxMDYxLjAgMjIuMSBMMTA3OC4wIDI1LjkgTDEwODkuMCAyMS41IEwxMTAxLjAgMjAuNSBMMTEwNy4wIDI1LjYgTDExMjEuMCAyNC41IEwxMTM5LjAgMjcuMyBMMTE1MS4wIDMwLjIgTDExNjIuMCAyNi45IEwxMTc0LjAgMjkuOCBMMTE4OS4wIDIzLjMgTDExOTUuMCAyNC41IEwxMjA4LjAgMjQuOCBMMTIxNC4wIDE4LjggTDEyMzEuMCAyMC43IEwxMjM5LjAgMTIuNCBMMTI1NC4wIDEyLjAgTDEyNjMuMCAxMC4zIEwxMjcwLjAgNS40IEwxMjg4LjAgNy41IEwxMjk3LjAgMy4wIEwxMzEwLjAgNi4xIEwxMzIxLjAgOC42IEwxMzM1LjAgOS44IEwxMzQ2LjAgNC44IEwxMzYwLjAgMTMuMCBMMTM3MC4wIDguNiBMMTM4OC4wIDE4LjkgTDE0MDEuMCAxNy4yIEwxNDA4LjAgMTguOCBMMTQyMy4wIDE5LjYgTDE0NDAuMCAyMC41IEwxNDU4LjAgMjMuOSBMMTQ3Ni4wIDE5LjkgTDE0ODcuMCAyMS41IEwxNDk3LjAgMjYuMyBMMTUwMy4wIDI0LjAgTDE1MTUuMCAyNS4yIEwxNTIyLjAgMzEuMCBMMTUzMS4wIDMxLjcgTDE1NDIuMCAzNC4wIEwxNTU2LjAgMzUuOCBMMTU3MS4wIDM4LjYgTDE1ODIuMCA0NC44IEwxNTkwLjAgNDMuNiBMMTYwMC4wIDQzLjggTDE2MDAgNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg=="),linear-gradient(#000,#000);-webkit-mask-size:1600px 70px,100% calc(100% - 68px);mask-size:1600px 70px,100% calc(100% - 68px);-webkit-mask-position:0 top,bottom;mask-position:0 top,bottom;-webkit-mask-repeat:repeat-x,no-repeat;mask-repeat:repeat-x,no-repeat}
+#ijk .ijk-wstage{position:absolute;left:0;top:0;width:1200px;height:896px;transform-origin:0 0}
+#ijk .ijk-wstage>img:not(.wmap){position:absolute;inset:0;width:1200px;height:896px;max-width:none}
+#ijk .ijk-wstage .wmap{position:absolute;left:30px;top:252px;width:220px;height:192px;z-index:1;transform-origin:0 50%;transform:perspective(700px) rotateY(9deg) rotate(1.6deg);filter:saturate(.85) brightness(.95)}
+#ijk .ijk-wstage svg{position:absolute;inset:0;width:1200px;height:896px;z-index:4;pointer-events:none;overflow:visible}
+#ijk .ijk-wstage .bb{position:absolute;z-index:3;white-space:nowrap;background:#fff;border:5px solid #111;border-radius:36px;padding:14px 22px;font-family:'Acme',cursive;font-style:italic;text-transform:uppercase;font-size:44px;line-height:1.06;text-align:center;box-shadow:6px 6px 0 #111;color:#111}
+#ijk .ijk-wstage .bb.bird{background:#F6E27A}
+#ijk .ijk-wstage .bb.oval{white-space:normal;border:4px solid #111;border-radius:48% 52% 46% 54% / 56% 50% 50% 44%;padding:40px 30px;font-size:32px;line-height:1.08;box-shadow:8px 8px 0 #111;transform:rotate(-3deg)}
+#ijk .ijk-wstage .bb.bird.oval{padding:32px 26px;font-size:30px;transform:rotate(3deg)}
+
+/* Rev 10: mobile PRE-ORDER pill on the town roofs, same size as the homepage mobile hero-order button */
+#ijk .ijk-po{display:none}
+@media (max-width:900px){
+ #ijk .ijk-sky{height:auto;min-height:0;max-height:none}
+ #ijk .ijk-po{display:inline-flex;align-items:center;gap:8px;position:absolute;z-index:7;right:5vw;bottom:calc(4vw + 16px);min-height:52px;padding:0 22px;border-radius:999px;background:#F6E27A;color:#24170C;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:18px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35);border:0}
+ #ijk .ijk-po svg{flex:none}
+ #ijk .ijk-po:active{transform:translateY(1px);box-shadow:0 2px 8px rgba(0,0,0,.35)}
+ #ijk .ijk-scene{position:relative;height:calc(75vw + 18px)}
+ #ijk .ijk-skycopy{position:relative;right:auto;bottom:auto;width:auto;margin:0;border:0;border-top:3px solid #111;box-shadow:none;background:#16213D;padding:26px 6vw 34px}
+ #ijk .ijk-se .ijk-wrap{grid-template-columns:1fr;gap:36px}
+ #ijk .ijk-book{width:min(88vw,calc((100svh - 150px)*.8))}
+ #ijk .ijk-book.opened{transform:none}
+ #ijk .ijk-page.flipped{opacity:0}
+ #ijk .ijk-wake{--tr:39px;height:calc(75vw + 78px);min-height:0;-webkit-mask-size:900px 40px,100% calc(100% - 39px);mask-size:900px 40px,100% calc(100% - 39px)}
+ #ijk .ijk-getr{white-space:normal}
+ #ijk .ijk-ks{white-space:nowrap;font-size:15px;padding:0 18px;min-height:46px}
+ #ijk .ijk-torn{margin-top:-39px;padding-top:90px;padding-bottom:100px;-webkit-mask-size:900px 40px,100% calc(100% - 39px);mask-size:900px 40px,100% calc(100% - 39px)}
+}
+@media (prefers-reduced-motion:reduce){#ijk .ijk-sky *{animation:none!important}}
+</style>
+
+<div class="ijk-sky" id="ijk-top">
+  <div class="ijh"><nav class="nav" id="ijnav">
+    <a class="logo" href="/"><img src="https://adminlevenstein.github.io/indojack-mockup/img/logo-indojack-sign.png" alt="IndoJack Coffee"></a>
+    <ul>
+      <li><a href="https://adminlevenstein.github.io/indojack-mockup/beans.html">The Beans</a></li>
+      <li><a href="https://adminlevenstein.github.io/indojack-mockup/adventure.html">The Adventure</a></li>
+      <li><a href="https://adminlevenstein.github.io/indojack-mockup/beans.html#waitlist">Join the Waitlist</a></li>
+    </ul>
+    <a class="shop" href="https://www.kickstarter.com/indojackcoffee"><svg viewBox="0 0 200 120" aria-hidden="true"><g transform="translate(6 6)" fill="#111"><polygon points="40,80 12,112 70,92"></polygon><ellipse cx="108" cy="52" rx="86" ry="44"></ellipse></g><polygon points="40,80 12,112 70,92" fill="#FFF27C" stroke="#111" stroke-width="5" stroke-linejoin="round"></polygon><ellipse cx="108" cy="52" rx="86" ry="44" fill="#FFF27C" stroke="#111" stroke-width="5"></ellipse><polygon points="44,77 19,105 69,88" fill="#FFF27C"></polygon></svg><svg class="cart" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"></path><circle cx="9.5" cy="20" r="1.4" fill="currentColor"></circle><circle cx="17.5" cy="20" r="1.4" fill="currentColor"></circle></svg><span>Pre-order</span></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('ijnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');this.querySelector('b').textContent=o?'Close':'Menu';this.querySelector('i').textContent=o?'\u2715':'\u2630'"><i aria-hidden="true">☰</i><b>Menu</b></button>
+  </nav></div>
+  <div class="ijk-scene" id="ijkScene">
+    <div class="ijk-stage" id="ijkStage">
+      <img class="bg" src="https://adminlevenstein.github.io/indojack-mockup/img/santa-bg.jpg" alt="">
+      <i class="moon"></i>
+      <i class="puff" style="left:928px;top:635px;animation-delay:-5s"></i><i class="puff" style="left:928px;top:635px;animation-delay:-2s"></i>
+      <i class="puff" style="left:1118px;top:598px;animation-delay:-.8s"></i><i class="puff" style="left:1118px;top:598px;animation-delay:-3.8s"></i>
+      <i class="tw" style="left:398px;top:40px"></i><i class="tw" style="left:262px;top:60px;animation-delay:-.7s"></i><i class="tw" style="left:858px;top:210px;animation-delay:-1.3s"></i>
+      <i class="tw" style="left:1168px;top:345px;animation-delay:-.4s"></i><i class="tw" style="left:55px;top:333px;animation-delay:-1.8s"></i><i class="tw" style="left:770px;top:42px;animation-delay:-1s"></i>
+      <div class="ijk-team">
+        <div class="sl" style="left:111px;top:209px;width:1037px"><img src="https://adminlevenstein.github.io/indojack-mockup/img/santa-team.png" alt="Santa and Jack flying in the sleigh with a sack of Sumatra coffee, pulled by reindeer"><span class="sack" style="left:58px;top:171px">Sumatra<small>Coffee</small></span></div>
+      </div>
+      <div class="bd" style="left:640px;top:235px;width:150px"><img src="https://adminlevenstein.github.io/indojack-mockup/img/hugo-fly.png" alt="Hugo the hornbill" style="width:150px;transform:scaleX(-1)"></div>
+    </div>
+    <div class="ijk-snow"></div><div class="ijk-snow s2"></div>
+    <a class="ijk-po" href="https://www.kickstarter.com/indojackcoffee"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg><span>Pre-order</span></a>
+  </div>
+</div>
+
+<section id="ijk-comic" class="ijk-se ijk-torn">
+  <div class="ijk-wrap">
+    <button class="ijk-secover" type="button" data-ijk-open aria-label="Read the comic The sleepy Santa">
+      <span class="tag">Special edition</span>
+      <img src="https://adminlevenstein.github.io/indojack-mockup/img/v6-cover.jpg" alt="Jack and Hugo the hornbill outside a snowy cabin" loading="lazy">
+    </button>
+    <div>
+      <p class="ijk-eyebrow">Holiday Edition</p>
+      <span class="ijk-vol">Vol 06 &middot; Sleepy Santa</span>
+      <h2>The sleepy Santa</h2>
+      <p>Christmas Eve, a sleeping Santa and one Sumatran espresso. Read Jack&rsquo;s holiday adventure.</p>
+      <button class="ijk-cta" type="button" data-ijk-open>Read the comic</button>
+    </div>
+  </div>
+  <h2 class="ijk-getr">Get your special rewards</h2>
+  <div class="ijk-getbtn"><a class="ijk-ks" href="https://www.kickstarter.com/indojackcoffee"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg><span>Back us on Kickstarter</span></a></div>
+</section>
+
+<section class="ijk-wake" id="ijk-wake">
+  <div class="ijk-wstage" id="ijkWStage">
+    <img src="https://adminlevenstein.github.io/indojack-mockup/img/v6-p2.jpg" alt="Santa asleep at his desk in the workshop while Jack and the elves panic" loading="lazy">
+    <svg viewBox="0 0 1200 896"></svg>
+    <div class="bb oval" style="left:560px;top:150px;width:300px" data-tx="872" data-ty="372" data-g="55">Christmas Eve and Santa's asleep?</div>
+    <div class="bb bird oval" style="left:915px;top:146px;width:220px" data-tx="968" data-ty="330" data-g="22">Big trouble</div>
+  </div>
+</section>
+
+<div class="ijk-fb" id="ijkFb" role="dialog" aria-modal="true" aria-label="Comic reader">
+  <button class="ijk-fbclose" type="button" aria-label="Close comic">&#10005;</button>
+  <div class="ijk-book" id="ijkBook"></div>
+  <div class="ijk-fbbar"><button id="ijkPrev" type="button">&lsaquo; Back</button><span class="pg" id="ijkPg"></span><button id="ijkNext" type="button">Next &rsaquo;</button></div>
+</div>
+
+<script>(function(){
+  var A='https://adminlevenstein.github.io/indojack-mockup/img';
+  // hero: cover-fit the 1200x896 scene, keeping the sleigh and reindeer in view
+  var sc=document.getElementById('ijkScene'),stg=document.getElementById('ijkStage');
+  function fit(){var W=sc.clientWidth,H=sc.clientHeight,s=W>900?Math.max(W/1200,H/896):W/1200,fx=640,fy=W>900?525:448;
+    var l=Math.min(0,Math.max(W-1200*s,W/2-fx*s)),t=Math.min(0,Math.max(H-896*s,-24*s));
+    stg.style.transform='translate('+l+'px,'+t+'px) scale('+s+')';pin(sc,l,t,s);}
+  // puts a Kickstarter button on a point of the art (data-sx/sy), kept inside the box
+  function pin(box,l,t,s){box.parentNode.querySelectorAll('.ijk-ks[data-sx]').forEach(function(b){var W=box.clientWidth,H=box.clientHeight,w=b.offsetWidth/2+12,h=b.offsetHeight/2+12,hb=h+(box.id==='ijkScene'?70:0);
+    b.style.left=Math.max(w,Math.min(W-w,l+b.dataset.sx*s))+'px';b.style.top=Math.max(h,Math.min(H-hb,t+b.dataset.sy*s))+'px'})}
+  if(sc&&stg&&!stg.dataset.wired){stg.dataset.wired='1';fit();addEventListener('resize',fit);(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);}
+  var wk=document.getElementById('ijk-wake'),ws=document.getElementById('ijkWStage');
+  function wfit(){var W=wk.clientWidth,H=wk.clientHeight,T=W>900?68:39,s,l,t;
+    if(W>900){s=Math.max(W/1200,H/896);l=Math.min(0,Math.max(W-1200*s,W/2-640*s));t=Math.min(0,Math.max(H-896*s,(H-2*T)/2+T-470*s,T-110*s));}
+    else{s=W/1200;l=0;t=(H-896*s)/2;}
+    ws.style.transform='translate('+l+'px,'+t+'px) scale('+s+')';}
+  if(wk&&ws&&!ws.dataset.wired){ws.dataset.wired='1';wfit();addEventListener('resize',wfit);
+    (document.fonts?document.fonts.ready:Promise.resolve()).then(function(){wfit();tails(ws)});}
+
+  // Vol 06 dialogue: verbatim from comic_page.html PAGES.v6 (approved). Layout: carousel layout.js v6.
+  var COVER={src:'v6-cover.jpg',box:[30,28,1170,866],fx:820};
+  var P=[
+   {art:'v6-p1.jpg',top:440,b:[{w:'jack',t:'Brr! Who ordered coffee?',x:70,y:170,tx:69,ty:46,g:95},{w:'bird',t:'Santa did!',x:700,y:250,tx:80,ty:35,g:45}]},
+   {art:'v6-p2.jpg',top:440,b:[{w:'jack',t:"Christmas Eve and Santa's asleep?",x:70,y:150,tx:73,ty:43,g:85},{w:'bird',t:'Big trouble',x:690,y:300,tx:83,ty:34,g:45}]},
+   {art:'v6-p3.jpg',top:440,b:[{w:'jack',t:'One Sumatran espresso, coming up!',x:70,y:220,tx:27,ty:50,g:95}]},
+   {art:'v6-p4.jpg',top:300,b:[{w:'jack',t:'Ho ho WOW!',x:300,y:96,tx:59,ty:36,g:75},{w:'jack',t:'Told you it works!',x:480,y:1080,tx:73,ty:56,g:95}]},
+   {art:'v6-p5.jpg',top:300,b:[{w:'jack',t:'Special delivery!',x:90,y:1080,tx:31,ty:47,g:70},{w:'bird',t:'Down the chimney!',x:500,y:96,tx:59,ty:33,g:55}]},
+   {art:'v6-p6.jpg',top:440,b:[{w:'jack',t:'Merry Christmas, everyone!',x:70,y:170,tx:71,ty:31,g:45},{w:'bird',t:'Happy brewing!',x:600,y:300,tx:80,ty:33,g:40}]}
+  ];
+  function tails(root){(root.id==='ijkWStage'?[root]:root.querySelectorAll('.ijk-sl')).forEach(function(s){var svg=s.querySelector('svg');if(!svg)return;var h='',R=s.offsetWidth-60;
+    s.querySelectorAll('.bb').forEach(function(b){if(b.offsetLeft+b.offsetWidth>R)b.style.left=(R-b.offsetWidth)+'px'});
+    s.querySelectorAll('.bb').forEach(function(b){var cx=b.offsetLeft+b.offsetWidth/2,cy=b.offsetTop+b.offsetHeight/2,tx=+b.dataset.tx,ty=+b.dataset.ty,dx=tx-cx,dy=ty-cy,L=Math.hypot(dx,dy);dx/=L;dy/=L;
+      var sx=Math.abs(dx)>1e-6?(b.offsetWidth/2)/Math.abs(dx):1e9,sy=Math.abs(dy)>1e-6?(b.offsetHeight/2)/Math.abs(dy):1e9,m=b.classList.contains('oval')?1/Math.hypot(dx/(b.offsetWidth/2),dy/(b.offsetHeight/2)):Math.min(sx,sy),px=tx-dx*b.dataset.g,py=ty-dy*b.dataset.g,nx=-dy,ny=dx,w=22,f=b.classList.contains('bird')?'#F6E27A':'#fff';
+      // fill starts inside the bubble so it covers the bubble border and shadow; ink only on the two sides
+      var ix=cx+dx*(m-16),iy=cy+dy*(m-16),ox=cx+dx*(m-3),oy=cy+dy*(m-3);
+      h+='<polygon points="'+(ix+nx*w)+','+(iy+ny*w)+' '+px+','+py+' '+(ix-nx*w)+','+(iy-ny*w)+'" fill="'+f+'"/>'
+       +'<polyline points="'+(ox+nx*w)+','+(oy+ny*w)+' '+px+','+py+' '+(ox-nx*w)+','+(oy-ny*w)+'" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>'});
+    svg.innerHTML=h})}
+  var fb=document.getElementById('ijkFb'),book=document.getElementById('ijkBook'),pg=document.getElementById('ijkPg');
+  if(!fb||fb.dataset.wired)return;fb.dataset.wired='1';
+  var pages=[],cur=0,built=false;
+  function esc(t){return t.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function lines(t){return esc(t).replace(/([!?.]) (?=\S)/g,'$1<br>')}
+  function coverSlide(){var c=COVER,k=1350/(c.box[3]-c.box[1]),h=896*k,w=1200*k,l=Math.min(-c.box[0]*k,Math.max(540-c.fx*k,1080-c.box[2]*k));
+    return '<div class="ijk-sl cov"><img class="c" src="'+A+'/'+c.src+'" alt="" style="height:'+h+'px;width:'+w+'px;left:'+l+'px;top:'+(-c.box[1]*k)+'px"><div class="band"><div class="v">Vol 06</div><div class="t">The sleepy Santa</div></div></div>'}
+  function panelSlide(p,i){var h='<div class="ijk-sl"><div class="fr" style="top:'+p.top+'px"><img src="'+A+'/'+p.art+'" alt=""></div><svg></svg>';
+    p.b.forEach(function(b){h+='<div class="bb'+(b.w==='bird'?' bird':'')+'" style="left:'+b.x+'px;top:'+b.y+'px" data-tx="'+(68+b.tx/100*934)+'" data-ty="'+(p.top+8+b.ty/100*700)+'" data-g="'+b.g+'">'+lines(b.t)+'</div>'});
+    return h+'<span class="num">'+(i+1)+' / 6</span></div>'}
+  var KS='<a class="ijk-ks" href="https://www.kickstarter.com/indojackcoffee"><svg viewBox="0 0 24 24" aria-hidden="true" ><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg><span>Back us on Kickstarter</span></a>';
+  function endSlide(){return '<div class="ijk-sl end"><b>The end</b>'+KS+'</div>'}
+    function scale(){var k=book.clientWidth/1080;book.style.setProperty('--k',k);book.querySelectorAll('.ijk-sl').forEach(function(s){s.style.setProperty('--k',k)})}
+  function build(){var faces=[coverSlide()];P.forEach(function(p,i){faces.push(panelSlide(p,i))});faces.push(endSlide());
+    book.innerHTML='';pages=[];
+    faces.forEach(function(f,i){var d=document.createElement('div');d.className='ijk-page';d.innerHTML='<div class="ijk-face">'+f+'</div><div class="ijk-face back">'+f+'</div>';
+      d.addEventListener('click',function(e){if(e.target.closest('a'))return;go(i===cur?1:-1)});book.appendChild(d);pages.push(d)});
+    built=true;cur=0;upd();}
+  function upd(){book.classList.toggle('opened',cur>0&&innerWidth>900);pages.forEach(function(p,i){p.classList.toggle('flipped',i<cur);p.style.zIndex=i<cur?i:pages.length-i});pg.textContent=(cur+1)+' / '+pages.length}
+  function go(d){cur=Math.max(0,Math.min(pages.length-1,cur+d));upd()}
+  function open(){if(!built)build();fb.classList.add('open');document.body.style.overflow='hidden';scale();
+    (document.fonts?document.fonts.ready:Promise.resolve()).then(function(){tails(book)});}
+  function close(){fb.classList.remove('open');document.body.style.overflow=''}
+  document.querySelectorAll('[data-ijk-open]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();open()})});
+  document.getElementById('ijkNext').onclick=function(){go(1)};document.getElementById('ijkPrev').onclick=function(){go(-1)};
+  fb.querySelector('.ijk-fbclose').onclick=close;fb.addEventListener('click',function(e){if(e.target===fb)close()});
+  addEventListener('keydown',function(e){if(!fb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+  addEventListener('resize',function(){if(fb.classList.contains('open'))scale()});
+  var x0=null;book.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  book.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?1:-1);x0=null});
+})();</script>
+<!-- ===== end Santa special edition ===== -->
+
+
+<div class="ijh ijh-foot"><button class="ijtop" type="button" aria-label="Back to top">BACK TO TOP <span aria-hidden="true">↑</span></button>
+<footer class="torn-t">
+  <div class="wrap">
+    <div class="bigrow"><p class="big fit" style="font-size: 141.588px; display: block; text-align: center; font-weight: 400;">IndoJack</p></div>
+    <div class="top">
+      <div><p class="join">Join the expedition</p>
+        <form class="news" onsubmit="return false"><input type="email" placeholder="Email address" aria-label="Email"><button>Sign up</button></form></div>
+      <div class="fco"><ul><li><a href="/#story">The Story</a></li><li><a href="https://adminlevenstein.github.io/indojack-mockup/beans.html">The Beans</a></li><li><a href="https://adminlevenstein.github.io/indojack-mockup/adventure.html">The Adventure</a></li><li><a href="https://adminlevenstein.github.io/indojack-mockup/beans.html#tasting">Taste Panel</a></li><li><a href="https://adminlevenstein.github.io/indojack-mockup/beans.html#waitlist">Join Waitlist</a></li><li><a href="https://www.kickstarter.com/indojackcoffee">Pre-Order</a></li></ul></div>
+    </div>
+    <p class="ijk-disc">*Nespresso&reg; is a registered trademark of Soci&eacute;t&eacute; des Produits Nestl&eacute; S.A., and is not affiliated with IndoJack Coffee. Compatible with most Nespresso&reg; Original machines.</p>
+    <div class="legal"><span>Sourced from the wild slopes of Indonesia</span><span>© 2026 IndoJack Coffee</span></div>
+  </div>
+</footer></div>
+<script>(function(){
+  var r=document.querySelector('.ijh-foot');if(!r||r.dataset.wired)return;r.dataset.wired='1';
+  function fit(){r.querySelectorAll('footer .fit').forEach(function(el){var W=el.parentElement.clientWidth;el.style.fontSize='100px';el.style.display='inline-block';var w=el.scrollWidth;el.style.display='block';el.style.textAlign='center';el.style.fontSize=(100*W/w*.65)+'px'})}
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('resize',fit);fit();
+  var b=r.querySelector('.ijtop'),hero=document.getElementById('ijk-top');
+  function t(){var q=hero&&hero.getBoundingClientRect();b.classList.toggle('show',q?q.bottom<innerHeight*0.2:(pageYOffset>300))}
+  addEventListener('scroll',t,{passive:true});b.addEventListener('click',function(){(hero||document.body).scrollIntoView({behavior:'smooth',block:'start'})});t();
+})();</script>
+</div>
+<div id="notify" style="scroll-margin-top:20px"></div>
