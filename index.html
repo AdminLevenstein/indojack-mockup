@@ -595,6 +595,13 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
   #ij .shop span{top:1px!important;left:0!important;font-size:inherit!important}
   #ij .shop:hover{transform:translateY(-2px)!important;box-shadow:0 7px 18px rgba(0,0,0,.4);animation:none!important}
 }
+
+/* 2026-12-04: Home mobile. Jack bubble removed; PRE-ORDER NOW button moved up, right under the hero headline, so it shows without scrolling */
+@media (max-width:900px){
+  #ij .jack-say{display:none!important}
+  #ij .hero-order{top:calc(118px + 3 * clamp(2.4rem,11.5vw,3.6rem) + 22px);bottom:auto!important;left:7vw!important;min-height:52px;font-size:18px}
+  #ij .jack{width:min(68vw,330px,38vh)!important}
+}
 </style>
 </head>
 <body>
@@ -623,7 +630,7 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
   <span class="hb-flock f1" data-hb="fly" style="top:14%"></span><span class="hb-flock f2" data-hb="fly" style="top:22%"></span><span class="hb-flock f3" data-hb="fly" style="top:9%"></span>
   <a class="hero-order" href="#plans"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg><span>Pre-order</span></a>
   <div class="jack-stage">
-    <div class="jack"><img src="img/jack-wave.png" alt="IndoJack waving"><div class="jack-say"><p>I source the volcanic gold so you can stay in your pajamas</p></div></div>
+    <div class="jack"><img src="img/jack-wave.png" alt="IndoJack waving"></div>
   </div>
   </section>
 
