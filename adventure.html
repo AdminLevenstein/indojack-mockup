@@ -813,6 +813,32 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
   #ij .nav.open .shop{width:234px!important;height:139px!important;margin:30px 0 0 -8px!important}
   #ij .nav.open .shop span{font-size:1.56rem!important;top:-6px!important;left:10px!important}
 }
+
+/* 2026-12-04: The Adventure, mobile only. Jack's bubble made round like the desktop one, above Jack's head, tail pointing down at him */
+@media (max-width:900px){
+  #ij .abubble{top:auto!important;bottom:calc(min(50vh,420px) - 22px)!important;left:6vw!important;right:auto!important;width:min(200px,52vw)!important;aspect-ratio:1.05/1;box-sizing:border-box;display:grid;place-items:center;padding:20px 22px!important;border-width:3.5px!important;box-shadow:6px 6px 0 #111!important}
+  #ij .abubble p{font-size:clamp(1.05rem,4.8vw,1.25rem)!important;line-height:1.04!important}
+  #ij .abubble::after{left:auto!important;right:6%!important;bottom:-18px!important;width:46px!important;height:34px!important;transform:skewX(35deg) rotate(20deg)!important}
+}
+
+/* 2026-12-04: mobile burger shows the word MENU (and CLOSE when open) so it is clear it is a menu */
+@media (max-width:900px){
+  #ij .burger,#ij .nav.open .burger{display:inline-flex!important;align-items:center;gap:6px;min-height:34px;padding:0 12px!important;border:2px solid #fff!important;border-radius:999px;background:rgba(0,0,0,.28)!important;color:#fff;font-size:13px!important;line-height:1}
+  #ij .burger i{font-style:normal;font-size:14px}
+  #ij .burger b{font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;position:relative;top:1px}
+  #ij .nav.open .burger{top:18px!important}
+}
+
+/* 2026-12-04: PRE-ORDER in capitals. Desktop nav PRE-ORDER is now the same plain order pill with a cart as the mobile hero button (the mobile menu keeps its bubble) */
+#ij .shop .cart{display:none}
+#ij .hero-order span{text-transform:uppercase}
+@media (min-width:901px){
+  #ij .shop{display:inline-flex!important;align-items:center;gap:8px;width:auto!important;height:50px!important;padding:0 24px!important;border-radius:999px;background:#F6E27A;color:#24170C!important;font-family:'Josefin Sans',sans-serif!important;font-weight:700!important;font-style:normal!important;font-size:17px!important;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 4px 14px rgba(0,0,0,.35);animation:none!important;transform:none!important;transition:transform .15s,box-shadow .15s}
+  #ij .shop > svg:not(.cart){display:none}
+  #ij .shop .cart{display:block;position:static;width:20px;height:20px;flex:none}
+  #ij .shop span{top:1px!important;left:0!important;font-size:inherit!important}
+  #ij .shop:hover{transform:translateY(-2px)!important;box-shadow:0 7px 18px rgba(0,0,0,.4);animation:none!important}
+}
 </style>
 </head>
 <body>
@@ -867,8 +893,8 @@ html[data-hf] #ij h1 .line{margin-bottom:-.24em!important}
       <li><a href="adventure.html" aria-current="page">The Adventure</a></li>
       <li><a href="#waitlist">Join the Waitlist</a></li>
     </ul>
-    <a class="shop" href="index.html#plans"><svg viewBox="0 0 200 120" aria-hidden="true"><g transform="translate(6 6)" fill="#111"><polygon points="40,80 12,112 70,92"/><ellipse cx="108" cy="52" rx="86" ry="44"/></g><polygon points="40,80 12,112 70,92" fill="#FFF27C" stroke="#111" stroke-width="5" stroke-linejoin="round"/><ellipse cx="108" cy="52" rx="86" ry="44" fill="#FFF27C" stroke="#111" stroke-width="5"/><polygon points="44,77 19,105 69,88" fill="#FFF27C"/></svg><span>Pre-order</span></a>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('ijnav').classList.toggle('open')">☰</button>
+    <a class="shop" href="index.html#plans"><svg viewBox="0 0 200 120" aria-hidden="true"><g transform="translate(6 6)" fill="#111"><polygon points="40,80 12,112 70,92"/><ellipse cx="108" cy="52" rx="86" ry="44"/></g><polygon points="40,80 12,112 70,92" fill="#FFF27C" stroke="#111" stroke-width="5" stroke-linejoin="round"/><ellipse cx="108" cy="52" rx="86" ry="44" fill="#FFF27C" stroke="#111" stroke-width="5"/><polygon points="44,77 19,105 69,88" fill="#FFF27C"/></svg><svg class="cart" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg><span>Pre-order</span></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('ijnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');this.querySelector('b').textContent=o?'Close':'Menu';this.querySelector('i').textContent=o?'\u2715':'\u2630'"><i aria-hidden="true">☰</i><b>Menu</b></button>
   </nav>
   <div class="ajack" aria-hidden="true"><img src="img/jack-wave.png" alt=""></div>
   <div class="abubble"><p>I source the volcanic gold so you can stay in your pajamas</p></div>
